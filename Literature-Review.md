@@ -40,6 +40,8 @@
        Android is developed by Google. Google improved Android in November 2007. Android is an open source arena for software developers. Android is used Linux Kernel based and Java libraries. [10] Android Studio is used for developing Android Application. Android Studio is better designer then other IDE. Developers used Android Studio for JetBrains Intellij Idea because JetBrains comforting good designs. Google provide own libraries reach Android Studio. Application development is easy. Android Studio provide writing code, publish and debugger is easier.
 Android is using sql database from SQLite. SQLite is an Open Source Coded Database embedded in Android. The memory capacity required for operation is very small. SQLite is available on all Android devices. On Android, you do not need to install or configure anything to use the SQLite database.
 
+***
+
 
 *B. iOS*
 
