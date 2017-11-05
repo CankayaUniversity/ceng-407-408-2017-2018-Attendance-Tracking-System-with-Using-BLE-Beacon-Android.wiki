@@ -1,1 +1,12 @@
-Welcome to the ceng-407-408-project-attendance-system wiki!
+**Design and Implementation of Attendance Tracking and Monitoring System using BLE Beacon**
+
+
+Description:
+
+Tracking and monitoring students’ attendance to lectures is a time-consuming activity for instructors. The proposed system automatically uses the
+Bluetooth Low Energy (BLE) 4.0 communication of the student smartphones as the student enters the lecture hall of the course to check the
+location of the beacon and automatically confirm the presence if it is valid. It is characterized by the fact that there are no actions to be taken by the
+students or instructors for the tracking of participation. The system also recognizes student and instructor modes with their phone numbers. This
+makes it more convenient to use, since there are no other actions. In addition to automatic attendance system, the project includes verified
+attendance system by using a mobile application that uploads the photo of the students to a server, and a detailed reporting with e-mail alert
+system to monitor students’ attendances
