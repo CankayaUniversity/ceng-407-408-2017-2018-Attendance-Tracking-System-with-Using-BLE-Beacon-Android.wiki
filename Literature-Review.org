@@ -1,4 +1,4 @@
-*Design and Implementation of Attendance Tracking and Monitoring System using BLE Beacon*
+Design and Implementation of Attendance Tracking and Monitoring System using BLE Beacon
 
 
 *1. Literature Review*
