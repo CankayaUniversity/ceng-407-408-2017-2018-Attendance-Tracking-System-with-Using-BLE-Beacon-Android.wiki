@@ -19,7 +19,7 @@ Berkan Gürel 201611672
        In lectures or offices, this technology can be used for attendance tracking easily by developing a simple application which will be in touch with both server and the mobile phones of the employees. By placing the several BLE Beacon devices to different parts of lecture halls or offices, students and employees can easily be tracked inside of the building. What we are trying to do in this project is students can be tracked by BLE Beacon to ensure a consistent attendance in lectures and decrease the instructor’s workload on attendance tracking. 
 
 
-** *** *1.1.2.	Beacon Proximity Technologies*
+** *1.1.2.	Beacon Proximity Technologies*
 
 *** *A. Eddystone*
 
