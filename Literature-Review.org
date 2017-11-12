@@ -60,7 +60,7 @@ Android is using sql database from SQLite. SQLite is an Open Source Coded Databa
 
 ** *1.2.	Related Studies*
 
-    *** * 1.2.1* LoCo: boosting for indoor location classification combining Wi-Fi and BLE by Matthew Copper, Jacob Biehl, Gerry Fillby and Sven Kratz
+   * 1.2.1 LoCo: boosting for indoor location classification combining Wi-Fi and BLE by Matthew Copper, Jacob Biehl, Gerry Fillby and Sven Kratz*
 
       In this project, project owners and collaborators wanted to enhance the success of the indoor applications on the indoor positioning because current frameworks for implementing indoor positioning work well for outdoor positioning but not enough for indoor positioning. So, they presented a new framework which is named “LoCo” that can ensure excessively accurate indoor positioning in room-level. Furthermore, this framework does not require specialized location hardware, just uses the radios which are combined with most modern devices. [14] LoCo is composed of three components which are deployment points for Wi-Fi accessing and BLE Beacons, engine for classification and a service that is running on client’s smartphone. [15] Additionally, they created a new boosting to be able to detect in which room of the large office the smartphone is in. Furthermore, they used a method called “Redpin” to compare their method’s accuracy and they compared these methods in three ways: with only BLE, with only Wi-Fi, and with BLE and Wi-Fi together. For their framework(LoCo), they want to use both BLE and Wi-Fi combined.
 
