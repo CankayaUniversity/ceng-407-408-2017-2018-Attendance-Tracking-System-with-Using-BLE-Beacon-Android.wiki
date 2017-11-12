@@ -124,3 +124,4 @@ Available: https://docs.microsoft.com/en-us/dotnet/framework/wcf/whats-wcf.
 
 [13]- Swift Apple Developer. (2017, November). Retwieved November 01,2017 from https://developer.apple.com/swift/
 
+[14]- Cooper, M., Biehl, J., Filby, G., & Kratz, S. (2016). LoCo: boosting for indoor location classification combining Wi-Fi and BLE. Personal and Ubiquitous Computing, 20(1), 83-96.
