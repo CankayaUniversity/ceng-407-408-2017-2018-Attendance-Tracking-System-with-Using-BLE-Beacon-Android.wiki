@@ -129,3 +129,7 @@ Available: https://docs.microsoft.com/en-us/dotnet/framework/wcf/whats-wcf.
 [13]- Swift Apple Developer. (2017, November). Retwieved November 01,2017 from https://developer.apple.com/swift/
 
 [14]- Cooper, M., Biehl, J., Filby, G., & Kratz, S. (2016). LoCo: boosting for indoor location classification combining Wi-Fi and BLE. Personal and Ubiquitous Computing, 20(1), 83-96.
+
+[15]- Stępień, J., Kołodziej, J., & Machowski, W. (2016). Mobile user tracking system with ZigBee. Microprocessors and Microsystems, 44, 47-55.
+
+[16]- Oosterlinck, D., Benoit, D., Baecke, P. and Van de Weghe, N. (2017). Bluetooth tracking of humans in an indoor environment: An application to shopping mall visits. Applied Geography, 78, pp.55-65.
