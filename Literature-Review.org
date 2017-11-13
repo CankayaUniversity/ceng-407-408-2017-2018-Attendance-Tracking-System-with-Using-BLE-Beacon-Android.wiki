@@ -50,11 +50,7 @@ Android is using sql database from SQLite. SQLite is an Open Source Coded Databa
 
 *** *B. iOS*
 
-       iOS is developed by Apple. Apple improved IOS in 2007. [10] Applications for iOS are written in Swift. The powerful programming language that is also easy to learn. Swift is a powerful and intuitive programming language for macOS, iOS, watchOS and tvOS. Writing Swift code is interactive and fun, the syntax is concise yet expressive, and Swift includes modern features developers love. Swift code is safe by design, yet also produces software that runs lightning-fast. Swift is an open source. Swift 4 was developed in the open at Swift.org, with source code, a bug tracker, mailing lists, and regular development builds available for everyone. [13]
-
-
-
-
+       iOS is developed by Apple. Apple improved IOS in 2007. [10] Applications for iOS are written in Swift. Learning Swift easy and it can powerful programming language. Programming language working different areas macOS, iOS, watchOS and tvOS. Developers use Swift for coding is safe, interactive and fun. Swift is an open source programming language. Swift 4 was developed in the open at Swift.org, with source code, a bug tracker, mailing lists, and regular development builds available for everyone [13].
 
 
 
@@ -81,7 +77,7 @@ Android is using sql database from SQLite. SQLite is an Open Source Coded Databa
 
 *** *1.2.2. Mobile user tracking system with ZigBee*
 
-ZigBee standard is low-power, short range (100m max) and relatively low data throughput (up to 100kbps). It belongs to LR-WPAN (Low-Rate Wireless Personal Area Network) class. ZigBee standard defines recommendations for network as well as application layer, utilizing for direct data transmission specified by IEEE 802.15.4. ZigBee use mobile node positioning for Friss equation. Friss equation is relating distance between nodes and power damping level. The system identifies the mobile object using localization algorithms in a network working with ZigBee network. ZigBee used museum group guide. [15]
+     ZigBee standard is low-power consumption. Range of ZigBee is a short max 100m. At the same time ZigBee low data throughput is 100 kbps. It property class is LR-WPAN (Low-Rate Wireless Personal Area Network). ZigBee standard defines recommendations for network and application layer, utilizing for direct data transmission specified by IEEE 802.15.4. ZigBee use Friss equation for mobile node positioning. Friss equation is relating distance between nodes and power damping level. ZigBee network working localization algorithms use mobile object identifies. ZigBee used museum group guide [15].
 
 *** *1.2.3. Bluetooth tracking of humans in an indoor environment*
 
@@ -91,10 +87,6 @@ Collecting data of spatio-temporal behaviors of individuals is being important i
 Although there are a lot of methods for tracking individuals in an indoor environment like GPS, Wi-Fi, Radio Frequency Identification (RFID), project owners used Bluetooth technology. The methodology of Bluetooth tracking uses wireless Bluetooth signals of mobile phones and a Bluetooth scanner is needed to capture these signals. These scanners scan steadily the environment to gather signals and register every gathered data. Moreover, researchers claim that Bluetooth is also positioning technology. The used methodology is proximity principle. Proximity principle is that every location of phones that are detected by the scanner is approximated by the location of the scanner. Also, Bluetooth methodology is a non-participatory tracking method. Non-participatory participatory means that participants are not aware of being tracked. In other words, the participants do not need to do anything to be tracked such as installation of application to their mobile phones. In this methodology, every people should have identification. These individual identification can be achievable by registration of the Media Access Control (MAC) address of the device. [16]
 
 Project owners tested their study on tracking of humans in a shopping mall visits in a shopping mall which is in city center in Belgian and the duration of the study was three-week. 56 Bluetooth scanners were placed and during the study, analyzed collected data. As results of the study, it provided a real-life illustration of Bluetooth tracking in an indoor environment. The used methods more useful than other technologies like RFID and has a low cost. As an advantage of using Bluetooth technology is using MAC addresses against GPS because using MAC addresses cannot meet an identity of a person. Therefore, it is legal to use against using GPS tracking. As a conclusion, Bluetooth tracking is a successful methodology to collect information through wireless Bluetooth signals about spatio-temporal behaviors of individuals. [16]
-
-
-
-
 
 
 
