@@ -1,104 +1,90 @@
-Design and Implementation of Attendance Tracking and Monitoring System using BLE Beacon
+** A Review of The BLE Beacon Device and Its Technologies*
 
-Mertcan Kökcür 201411036
+*Melihsah Akin, Berkan Gurel and Mertcan Kokcur*
 
-Melihşah Akın 201411202
+*Department of Computer Engineering, Cankaya University*
 
-Berkan Gürel 201611672
+*18,11,2017, Version 0.3*
 
+* * Abstract*
 
-* *1. Literature Review*
+** 1.Introduction*
 
-** *1.1. Related Technologies*
+** 2.What Is BLE Beacon?*
 
-*** *1.1.1.	BLE Beacon*
-       Following the position of the someone or indicating the location of the buildings in indoor and outdoor places, Global Positioning System has been an only technology option for years. However, for the indoor positioning, GPS is not beneficial because it requires untainted signals from some satellites. Naturally, buildings can’t provide this requirement. Although we can detect the position of people in the meaning of coordinates, we can’t detect the position of them when they are inside the building while we are using the GPS technology. Consequently, a new technology is produced called “Indoor Positioning System(IPS)”. This technology provides tracking the people when they are inside. To be able to implement this technology, Bluetooth Low Energy(BLE) can be used for IPS. BLE signals are used for detecting the position of someone inside the building with a short-range wireless transmission to ensure low energy consumption and small sized devices. [1]  For processing and implementing these signals, a device is produced that is called “BLE Beacon”. BLE Beacon devices can be called as “super-small” computers with Bluetooth radios. [2]
+ [1]Following the position of the someone or indicating the location of the buildings in indoor and outdoor places, Global Positioning System has been an only technology option for years. However, for the indoor positioning, GPS is not beneficial because it requires untainted signals from some satellites. Naturally, buildings can’t provide this requirement. Although we can detect the position of people in the meaning of coordinates, we can’t detect the position of them when they are inside the building while we are using the GPS technology. Consequently, a new technology is produced called “Indoor Positioning System(IPS)”. This technology provides tracking the people when they are inside. To be able to implement this technology, Bluetooth Low Energy(BLE) can be used for IPS. BLE signals are used for detecting the position of someone inside the building with a short-range wireless transmission to ensure low energy consumption and small sized devices. [2]For processing and implementing these signals, a device is produced that is called “BLE Beacon”. BLE Beacon devices can be called as “super-small” computers with Bluetooth radios. 
 
-       If we want to talk about importance of BLE technology, we must say that this technology can provide to secure the information between two devices while they are in close range. Additionally, BLE Beacons can offer a cost-effective solution for indoor positioning. [3]
+[3]If we want to talk about importance of BLE technology, we must say that this technology can provide to secure the information between two devices while they are in close range. Additionally, BLE Beacons can offer a cost-effective solution for indoor positioning. 
 
-       In lectures or offices, this technology can be used for attendance tracking easily by developing a simple application which will be in touch with both server and the mobile phones of the employees. By placing the several BLE Beacon devices to different parts of lecture halls or offices, students and employees can easily be tracked inside of the building. What we are trying to do in this project is students can be tracked by BLE Beacon to ensure a consistent attendance in lectures and decrease the instructor’s workload on attendance tracking. 
+In lectures or offices, this technology can be used for attendance tracking easily by developing a simple application which will be in touch with both server and the mobile phones of the employees. By placing the several BLE Beacon devices to different parts of lecture halls or offices, students and employees can easily be tracked inside of the building. What we are trying to do in this project is students can be tracked by BLE Beacon to ensure a consistent attendance in lectures and decrease the instructor’s workload on attendance tracking.
 
+*** 2.1 Beacon Proximity Technologies*
 
-** *1.1.2.	Beacon Proximity Technologies*
+**** 2.1.1. Eddystone*
 
-*** *A. Eddystone*
+[3]BLE Beacon technology can be implemented in different platforms such as Android and iOS. Google is created a platform called “Eddystone” that can easily work with Android and iOS technologies. Eddystone is one of the platforms of the Beacon devices that works with Google Proximity Beacon API. By using this platform, Beacons can be deployed to both fixed places such as apartments, schools etc. and movable objects such as cars, trains. 
 
-        BLE Beacon technology can be implemented in different platforms such as Android and iOS. Google is created a platform called “Eddystone” that can easily work with Android and iOS technologies. Eddystone is one of the platforms of the Beacon devices that works with Google Proximity Beacon API. By using this platform, Beacons can be deployed to both fixed places such as apartments, schools etc. and movable objects such as cars,  trains. [3]
+*** *2.1.2. iBeacon*
 
-*** *B. iBeacon*
+[4]Nowadays, even the smartphones can be used as BLE Beacon device. Thus, the range of the BLE signals can be easily enhanced. In 2013, Apple Inc. introduced the iBeacon technology within the iOS7. iBeacon technology is one of the platforms of the Beacon devices [2]. If we want to talk about the benefits of this technology, we must say that iBeacon technology is a highly power-efficient solution for projects. Thus, the costs that can be spent on the power and energy can be deased.[5] Additionally, this technology is built with compatibility and portability. This means that this technology can be used both in iOS and Android platforms. So, this feature can minimize the difficulties which can occur when the requirements of the project are changed during the project development. 
 
-       Nowadays, even the smartphones can be used as BLE Beacon device. Thus, the range of the BLE signals can be easily enhanced. In 2013, Apple Inc. introduced the iBeacon technology within the iOS7. iBeacon technology is one of the platforms of the Beacon devices [2]. If we want to talk about the benefits of this technology, we must say that iBeacon technology is a highly power-efficient solution for projects. Thus, the costs that can be spent on the power and energy can be decreased. Additionally, this technology is built with compatibility and portability. This means that this technology can be used both in iOS and Android platforms. So, this feature can minimize the difficulties which can occur when the requirements of the project are changed during the project development. [4][5]
+*** *2.1.3. AltBeacon*
 
-*** *C. AltBeacon*
+AltBeacon is known as a protocol specification and can be used for defining a message format for beacon advertisements and these advertisements can be transmitted by devices (also can be called as sources) to nearby devices (also can be called receivers). Likewise, in the other platforms or protocols, AltBeacon has its own requirements. This protocol’s functionality is not limited with single-function devices, but can work as a feature with the devices that have Bluetooth Low Energy Signals and which have the requirements that are defined in Bluetooth Low Energy Specification 4.0. 
 
-       AltBeacon is known as a protocol specification and can be used for defining a message format for beacon advertisements and these advertisements can be transmitted by devices (also can be called as sources) to nearby devices (also can be called receivers). Likewise, in the other platforms or protocols, AltBeacon has its own requirements. This protocol’s functionality is not limited with single-function devices, but can work as a feature with the devices that have Bluetooth Low Energy Signals and which have the requirements that are defined in Bluetooth Low Energy Specification 4.0. [6] 
+** *2.2. Web Services: Windows Communication Foundation*
 
-** *1.1.3.	Web Services: Windows Communication Foundation*
+Today, desktop applications, mobile applications and web based applications become to run with the same data. In other words, same application data is used in different platforms at the same time. In multi-platform systems where you have accessed to the same resource, all these platforms accesses to data according to certain standards to protect data integrity. The name of the technology that provides these standards is web services [7].
 
-        Today, desktop applications, mobile applications and web based applications become to run with the same data. In other words, same application data is used in different platforms at the same time. In multi-platform systems where you have accessed to the same resource, all these platforms accesses to data according to certain standards to protect data integrity. The name of the technology that provides these standards is web services [7].
+From the past to present day, different service models have been developed for web service communication. Although Service-Oriented Architecture (SOA) is not new, one of the popular IT concepts of today must be Service-Oriented Architecture. One of the popular example of the web services is .NET. Before WCF (Windows Communication Foundation), .NET provides different opportunities to create services under .NET framework. Now, the latest programming model for creating and managing service oriented applications is WCF. Windows Communication Foundation is Microsoft’s next step in building service oriented applications after .NET framework. WCF provides features to applications to communicate with each other in different platforms [8]. The WCF architecture includes SOAP, WebHTTP, DATA, RIA, Workflow service models. In this architecture, SOAP is appropriate in interoperability standards and is a service model that can communicate with some languages like Java. WebHTTP service model includes skills that provides Uniform Resource Identifier (URI) based service operations with restful approaches. DATA service model is used when developers want to present data models within a restful interface. RIA is a middle layer service model that makes easy to be used and managed both client and server side of internet applications like Silverlight. Workflow service model is used for applications that has to be run in long term and requires continuity [9].
 
-	From the past to present day, different service models have been developed for web service communication. Although Service-Oriented Architecture (SOA) is not new, one of the popular IT concepts of today must be Service-Oriented Architecture. One of the popular example of the web services is .NET. Before WCF (Windows Communication Foundation), .NET provides different opportunities to create services under .NET framework. Now, the latest programming model for creating and managing service oriented applications is WCF. Windows Communication Foundation is Microsoft's next step in building service oriented applications after .NET framework. WCF provides features to applications to communicate with each other in different platforms [8]. The WCF architecture includes SOAP, WebHTTP, DATA, RIA, Workflow service models. In this architecture, SOAP is appropriate in interoperability standards and is a service model that can communicate with some languages like Java. WebHTTP service model includes skills that provides Uniform Resource Identifier (URI) based service operations with restful approaches. DATA service model is used when developers want to present data models within a restful interface. RIA is a middle layer service model that makes easy to be used and managed both client and server side of internet applications like Silverlight. Workflow service model is used for applications that has to be run in long term and requires continuity [9]. 
+** *2.3. Major Mobile Platforms*
 
+**** 2.3.1. Android*
 
-** *1.1.4.	Major Mobile Platforms*
+Android is developed by Google. Google improved Android in November 2007. Android is an open source arena for software developers. Android is used Linux Kernel based and Java libraries. [10] Android Studio is used for developing Android Application. Android Studio is better designer then other IDE. Developers used Android Studio for JetBrains Intellij Idea because JetBrains comforting good designs. Google provide own libraries reach Android Studio. Application development is easy. Android Studio provide writing code, publish and debugger is easier. Android is using sql database from SQLite. SQLite is an Open Source Coded Database embedded in Android. The memory capacity required for operation is very small. SQLite is available on all Android devices. On Android, you do not need to install or configure anything to use the SQLite database.
 
-*** *A. Android*
+*** *2.3.2. iOS*
 
-       Android is developed by Google. Google improved Android in November 2007. Android is an open source arena for software developers. Android is used Linux Kernel based and Java libraries. [10] Android Studio is used for developing Android Application. Android Studio is better designer then other IDE. Developers used Android Studio for JetBrains Intellij Idea because JetBrains comforting good designs. Google provide own libraries reach Android Studio. Application development is easy. Android Studio provide writing code, publish and debugger is easier.
-Android is using sql database from SQLite. SQLite is an Open Source Coded Database embedded in Android. The memory capacity required for operation is very small. SQLite is available on all Android devices. On Android, you do not need to install or configure anything to use the SQLite database.
+iOS is developed by Apple. Apple improved IOS in 2007. [10] Applications for iOS are written in Swift. Learning Swift easy and it can powerful programming language. Programming language working different areas macOS, iOS, watchOS and tvOS. Developers use Swift for coding is safe, interactive and fun. Swift is an open source programming language. Swift 4 was developed in the open at Swift.org, with source code, a bug tracker, mailing lists, and regular development builds available for everyone [13].
 
+** 3. Related Studies*
 
-*** *B. iOS*
+*** 3.1. LoCo: boosting for indoor location classification combining Wi-Fi and BLE*
 
-       iOS is developed by Apple. Apple improved IOS in 2007. [10] Applications for iOS are written in Swift. Learning Swift easy and it can powerful programming language. Programming language working different areas macOS, iOS, watchOS and tvOS. Developers use Swift for coding is safe, interactive and fun. Swift is an open source programming language. Swift 4 was developed in the open at Swift.org, with source code, a bug tracker, mailing lists, and regular development builds available for everyone [13].
+In this project, project owners and collaborators wanted to enhance the success of the indoor applications on the indoor positioning because current frameworks for implementing indoor positioning work well for outdoor positioning but not enough for indoor positioning. So, they presented a new framework which is named “LoCo” that can ensure excessively accurate indoor positioning in room-level. Furthermore, this framework does not require specialized location hardware, just uses the radios which are combined with most modern devices. [14] LoCo is composed of three components which are deployment points for Wi-Fi accessing and BLE Beacons, engine for classification and a service that is running on client’s smartphone. [14] Additionally, they created a new boosting to be able to detect in which room of the large office the smartphone is in. Furthermore, they used a method called “Redpin” to compare their method’s accuracy and they compared these methods in three ways: with only BLE, with only Wi-Fi, and with BLE and Wi-Fi together. For their framework(LoCo), they want to use both BLE and Wi-Fi combined.
 
-
-
-**  *1.2.	Related Studies*
-
-*** *1.2.1 LoCo: boosting for indoor location classification combining Wi-Fi and BLE by Matthew Copper, Jacob Biehl, Gerry Fillby and Sven Kratz*
-
-      In this project, project owners and collaborators wanted to enhance the success of the indoor applications on the indoor positioning because current frameworks for implementing indoor positioning work well for outdoor positioning but not enough for indoor positioning. So, they presented a new framework which is named “LoCo” that can ensure excessively accurate indoor positioning in room-level. Furthermore, this framework does not require specialized location hardware, just uses the radios which are combined with most modern devices. [14] LoCo is composed of three components which are deployment points for Wi-Fi accessing and BLE Beacons, engine for classification and a service that is running on client’s smartphone. [14] Additionally, they created a new boosting to be able to detect in which room of the large office the smartphone is in. Furthermore, they used a method called “Redpin” to compare their method’s accuracy and they compared these methods in three ways: with only BLE, with only Wi-Fi, and with BLE and Wi-Fi together. For their framework(LoCo), they want to use both BLE and Wi-Fi combined.
-
-      They built two testing area which consist of 41 beacons in 1100m2 and 70 beacons in 1900m2, respectively. The tables below show the experimental results of the methods and data sets. In these tables, first rows show that the results when the predefined map of the BLE Beacons are used. In next three rows, they show the result of Redpin method with only using BLE, only using Wi-Fi and using BLE and Wi-Fi together, respectively. In Table 1, 55 locations are tried to estimate and to estimate their locations, 1181 scans are used. In Table 2, location number is increased to 56 and number of scans are 2294. [14]
-
-
-
+They built two testing area which consist of 41 beacons in 1100m2 and 70 beacons in 1900m2, respectively. The tables below show the experimental results of the methods and data sets. In these tables, first rows show that the results when the predefined map of the BLE Beacons are used. In next three rows, they show the result of Redpin method with only using BLE, only using Wi-Fi and using BLE and Wi-Fi together, respectively. In Table 1, 55 locations are tried to estimate and to estimate their locations, 1181 scans are used. In Table 2, location number is increased to 56 and number of scans are 2294. [14]
 
 *Table 1:*
 
-[[https://i.hizliresim.com/WGpoWY.png]]
+​[[https://i.hizliresim.com/jQpMRL.png]]
 
 *Table 2:*
 
-[[https://i.hizliresim.com/POaGv9.png]]
+​[[https://i.hizliresim.com/Ma2Q4M.png]]
 
-		As it can be seen from the testing results, the method is created for this project is working more accurately then the other methods. Although the accuracy is similar, the time wasting of the Boosting method is much more less than the Redpin method. So, the project’s approach that the current frameworks are not be able to ensure highly-accurate indoor positioning is proved. Additionally, this project not only enhance the accuracy of the locating the location of smartphones, but also provides a highly power efficient solution.
+As it can be seen from the testing results, the method is created for this project is working more accurately then the other methods. Although the accuracy is similar, the time wasting of the Boosting method is much more less than the Redpin method. So, the project’s approach that the current frameworks are not be able to ensure highly-accurate indoor positioning is proved. Additionally, this project not only enhance the accuracy of the locating the location of smartphones, but also provides a highly power efficient solution.
 
-*** *1.2.2. Mobile user tracking system with ZigBee*
+3.2. Mobile user tracking system with ZigBee
 
-     ZigBee standard is low-power consumption. Range of ZigBee is a short max 100m. At the same time ZigBee low data throughput is 100 kbps. It property class is LR-WPAN (Low-Rate Wireless Personal Area Network). ZigBee standard defines recommendations for network and application layer, utilizing for direct data transmission specified by IEEE 802.15.4. ZigBee use Friss equation for mobile node positioning. Friss equation is relating distance between nodes and power damping level. ZigBee network working localization algorithms use mobile object identifies. ZigBee used museum group guide [15].
+ZigBee standard is low-power consumption. Range of ZigBee is a short max 100m. At the same time ZigBee low data throughput is 100 kbps. It property class is LR-WPAN (Low-Rate Wireless Personal Area Network). ZigBee standard defines recommendations for network and application layer, utilizing for direct data transmission specified by IEEE 802.15.4. ZigBee use Friss equation for mobile node positioning. Friss equation is relating distance between nodes and power damping level. ZigBee network working localization algorithms use mobile object identifies. ZigBee used museum group guide [15].
 
-*** *1.2.3. Bluetooth tracking of humans in an indoor environment*
+3.3. Bluetooth tracking of humans in an indoor environment
 
-An application to shopping mall visits
-Collecting data of spatio-temporal behaviors of individuals is being important in the developed world and this kind of applications has a wide domain range. In other words, these kind of applications can be applied on different type of companies, institutes and even malls because tracking data and analysis is necessary for all workplaces for environment management like crowd management, safety management and consumer research in marketing domain. In this study, the application covers in the area of marketing. However, the methodology that is used in this research is not limited for this domain. Main purpose of the project is tracking humans in an indoor environment and they discussed usability of application of Bluetooth technology according to their aims. [16]
+An application to shopping mall visits Collecting data of spatio-temporal behaviors of individuals is being important in the developed world and this kind of applications has a wide domain range. In other words, these kind of applications can be applied on different type of companies, institutes and even malls because tracking data and analysis is necessary for all workplaces for environment management like crowd management, safety management and consumer research in marketing domain. In this study, the application covers in the area of marketing. However, the methodology that is used in this research is not limited for this domain. Main purpose of the project is tracking humans in an indoor environment and they discussed usability of application of Bluetooth technology according to their aims. [16]
 
 Although there are a lot of methods for tracking individuals in an indoor environment like GPS, Wi-Fi, Radio Frequency Identification (RFID), project owners used Bluetooth technology. The methodology of Bluetooth tracking uses wireless Bluetooth signals of mobile phones and a Bluetooth scanner is needed to capture these signals. These scanners scan steadily the environment to gather signals and register every gathered data. Moreover, researchers claim that Bluetooth is also positioning technology. The used methodology is proximity principle. Proximity principle is that every location of phones that are detected by the scanner is approximated by the location of the scanner. Also, Bluetooth methodology is a non-participatory tracking method. Non-participatory participatory means that participants are not aware of being tracked. In other words, the participants do not need to do anything to be tracked such as installation of application to their mobile phones. In this methodology, every people should have identification. These individual identification can be achievable by registration of the Media Access Control (MAC) address of the device. [16]
 
 Project owners tested their study on tracking of humans in a shopping mall visits in a shopping mall which is in city center in Belgian and the duration of the study was three-week. 56 Bluetooth scanners were placed and during the study, analyzed collected data. As results of the study, it provided a real-life illustration of Bluetooth tracking in an indoor environment. The used methods more useful than other technologies like RFID and has a low cost. As an advantage of using Bluetooth technology is using MAC addresses against GPS because using MAC addresses cannot meet an identity of a person. Therefore, it is legal to use against using GPS tracking. As a conclusion, Bluetooth tracking is a successful methodology to collect information through wireless Bluetooth signals about spatio-temporal behaviors of individuals. [16]
 
-
-
-
-
-*  *References*
+** 4. References*
 
 [1]- Subedi, S., Kwon, G. R., Shin, S., Hwang, S. S., & Pyun, J. Y. (2016, July). Beacon based indoor positioning system using weighted centroid localization approach. In Ubiquitous and Future Networks (ICUFN), 2016 Eighth International Conference on (pp. 1016-1019). IEEE.
 
 [2]- Newman, N. (2014). Apple iBeacon technology briefing. Journal of Direct, Data and Digital Marketing Practice, 15 (3), 222-225.
 
-[3]- “Google	 Eddystone™	 and Platform	 Overview” Available at: https://developers.google.com/beacons/overview
+[3]- “Google Eddystone™ and Platform Overview” Available at: https://developers.google.com/beacons/overview
 
 [4]- Conte, G., De Marchi, M., Nacci, A. A., Rana, V., & Sciuto, D. (2014, November).BlueSentinel: a first approach using iBeacon for an energy efficient occupancy detection system. In BuildSys@ SenSys (pp. 11-19).
 
@@ -110,12 +96,7 @@ Project owners tested their study on tracking of humans in a shopping mall visit
 
 [8]- E. Newcomer and G. Lomow, Understanding SOA with web services. Upper Saddle River, NJ ; Munich [u.a.]: Addison-Wesley, 2007.
 
-
-
-[9]- "What Is Windows Communication Foundation", Docs.microsoft.com, 2017. [Online]. 
-Available: https://docs.microsoft.com/en-us/dotnet/framework/wcf/whats-wcf. 
-[Accessed: 29- Oct- 2017].
- 
+[9]- “What Is Windows Communication Foundation”, Docs.microsoft.com, 2017. [Online]. Available: https://docs.microsoft.com/en-us/dotnet/framework/wcf/whats-wcf. [Accessed: 29- Oct- 2017].
 
 [10]- Gronli, T. M., Hansen, J., Ghinea, G., & Younas, M. (2014, May). Mobile application platform heterogeneity: Android vs Windows Phone vs iOS vs Firefox OS. In Advanced Information Networking and Applications (AINA), 2014 IEEE 28th International Conference on (pp. 635-641). IEEE.
 
