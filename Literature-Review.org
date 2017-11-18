@@ -30,7 +30,7 @@ In lectures or offices, this technology can be used for attendance tracking easi
 
 *** *2.1.3. AltBeacon*
 
-AltBeacon is known as a protocol specification and can be used for defining a message format for beacon advertisements and these advertisements can be transmitted by devices (also can be called as sources) to nearby devices (also can be called receivers). Likewise, in the other platforms or protocols, AltBeacon has its own requirements. This protocol’s functionality is not limited with single-function devices, but can work as a feature with the devices that have Bluetooth Low Energy Signals and which have the requirements that are defined in Bluetooth Low Energy Specification 4.0. 
+[6]AltBeacon is known as a protocol specification and can be used for defining a message format for beacon advertisements and these advertisements can be transmitted by devices (also can be called as sources) to nearby devices (also can be called receivers). Likewise, in the other platforms or protocols, AltBeacon has its own requirements. This protocol’s functionality is not limited with single-function devices, but can work as a feature with the devices that have Bluetooth Low Energy Signals and which have the requirements that are defined in Bluetooth Low Energy Specification 4.0. 
 
 ** *2.2. Web Services: Windows Communication Foundation*
 
