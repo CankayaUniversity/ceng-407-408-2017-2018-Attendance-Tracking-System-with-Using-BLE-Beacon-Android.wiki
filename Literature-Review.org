@@ -18,9 +18,9 @@
 
 In lectures or offices, this technology can be used for attendance tracking easily by developing a simple application which will be in touch with both server and the mobile phones of the employees. By placing the several BLE Beacon devices to different parts of lecture halls or offices, students and employees can easily be tracked inside of the building. What we are trying to do in this project is students can be tracked by BLE Beacon to ensure a consistent attendance in lectures and decrease the instructor’s workload on attendance tracking.
 
- ** *2.1 Beacon Proximity Technologies*
+** *2.1 Beacon Proximity Technologies*
 
- *** *2.1.1. Eddystone*
+*** *2.1.1. Eddystone*
 
 [3]BLE Beacon technology can be implemented in different platforms such as Android and iOS. Google is created a platform called “Eddystone” that can easily work with Android and iOS technologies. Eddystone is one of the platforms of the Beacon devices that works with Google Proximity Beacon API. By using this platform, Beacons can be deployed to both fixed places such as apartments, schools etc. and movable objects such as cars, trains. 
 
