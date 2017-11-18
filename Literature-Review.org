@@ -6,11 +6,11 @@
 
 *18,11,2017, Version 0.3*
 
-* *Abstract*
+** Abstract*
 
 ** 1.Introduction*
 
-* * 2.What Is BLE Beacon?*
+** 2.What Is BLE Beacon?*
 
  [1]Following the position of the someone or indicating the location of the buildings in indoor and outdoor places, Global Positioning System has been an only technology option for years. However, for the indoor positioning, GPS is not beneficial because it requires untainted signals from some satellites. Naturally, buildings can’t provide this requirement. Although we can detect the position of people in the meaning of coordinates, we can’t detect the position of them when they are inside the building while we are using the GPS technology. Consequently, a new technology is produced called “Indoor Positioning System(IPS)”. This technology provides tracking the people when they are inside. To be able to implement this technology, Bluetooth Low Energy(BLE) can be used for IPS. BLE signals are used for detecting the position of someone inside the building with a short-range wireless transmission to ensure low energy consumption and small sized devices. [2]For processing and implementing these signals, a device is produced that is called “BLE Beacon”. BLE Beacon devices can be called as “super-small” computers with Bluetooth radios. 
 
@@ -18,9 +18,9 @@
 
 In lectures or offices, this technology can be used for attendance tracking easily by developing a simple application which will be in touch with both server and the mobile phones of the employees. By placing the several BLE Beacon devices to different parts of lecture halls or offices, students and employees can easily be tracked inside of the building. What we are trying to do in this project is students can be tracked by BLE Beacon to ensure a consistent attendance in lectures and decrease the instructor’s workload on attendance tracking.
 
-** * 2.1 Beacon Proximity Technologies*
+ ** *2.1 Beacon Proximity Technologies*
 
-*** * 2.1.1. Eddystone*
+ *** *2.1.1. Eddystone*
 
 [3]BLE Beacon technology can be implemented in different platforms such as Android and iOS. Google is created a platform called “Eddystone” that can easily work with Android and iOS technologies. Eddystone is one of the platforms of the Beacon devices that works with Google Proximity Beacon API. By using this platform, Beacons can be deployed to both fixed places such as apartments, schools etc. and movable objects such as cars, trains. 
 
@@ -40,7 +40,7 @@ From the past to present day, different service models have been developed for w
 
 ** *2.3. Major Mobile Platforms*
 
-**** 2.3.1. Android*
+*** *2.3.1. Android*
 
 Android is developed by Google. Google improved Android in November 2007. Android is an open source arena for software developers. Android is used Linux Kernel based and Java libraries. [10] Android Studio is used for developing Android Application. Android Studio is better designer then other IDE. Developers used Android Studio for JetBrains Intellij Idea because JetBrains comforting good designs. Google provide own libraries reach Android Studio. Application development is easy. Android Studio provide writing code, publish and debugger is easier. Android is using sql database from SQLite. SQLite is an Open Source Coded Database embedded in Android. The memory capacity required for operation is very small. SQLite is available on all Android devices. On Android, you do not need to install or configure anything to use the SQLite database.
 
@@ -48,9 +48,9 @@ Android is developed by Google. Google improved Android in November 2007. Androi
 
 iOS is developed by Apple. Apple improved IOS in 2007. [10] Applications for iOS are written in Swift. Learning Swift easy and it can powerful programming language. Programming language working different areas macOS, iOS, watchOS and tvOS. Developers use Swift for coding is safe, interactive and fun. Swift is an open source programming language. Swift 4 was developed in the open at Swift.org, with source code, a bug tracker, mailing lists, and regular development builds available for everyone [13].
 
-* * 3. Related Studies*
+* *3. Related Studies*
 
-*** 3.1. LoCo: boosting for indoor location classification combining Wi-Fi and BLE*
+** *3.1. LoCo: boosting for indoor location classification combining Wi-Fi and BLE*
 
 In this project, project owners and collaborators wanted to enhance the success of the indoor applications on the indoor positioning because current frameworks for implementing indoor positioning work well for outdoor positioning but not enough for indoor positioning. So, they presented a new framework which is named “LoCo” that can ensure excessively accurate indoor positioning in room-level. Furthermore, this framework does not require specialized location hardware, just uses the radios which are combined with most modern devices. [14] LoCo is composed of three components which are deployment points for Wi-Fi accessing and BLE Beacons, engine for classification and a service that is running on client’s smartphone. [14] Additionally, they created a new boosting to be able to detect in which room of the large office the smartphone is in. Furthermore, they used a method called “Redpin” to compare their method’s accuracy and they compared these methods in three ways: with only BLE, with only Wi-Fi, and with BLE and Wi-Fi together. For their framework(LoCo), they want to use both BLE and Wi-Fi combined.
 
@@ -66,11 +66,11 @@ They built two testing area which consist of 41 beacons in 1100m2 and 70 beacons
 
 As it can be seen from the testing results, the method is created for this project is working more accurately then the other methods. Although the accuracy is similar, the time wasting of the Boosting method is much more less than the Redpin method. So, the project’s approach that the current frameworks are not be able to ensure highly-accurate indoor positioning is proved. Additionally, this project not only enhance the accuracy of the locating the location of smartphones, but also provides a highly power efficient solution.
 
-3.2. Mobile user tracking system with ZigBee
+** *3.2. Mobile user tracking system with ZigBee*
 
 ZigBee standard is low-power consumption. Range of ZigBee is a short max 100m. At the same time ZigBee low data throughput is 100 kbps. It property class is LR-WPAN (Low-Rate Wireless Personal Area Network). ZigBee standard defines recommendations for network and application layer, utilizing for direct data transmission specified by IEEE 802.15.4. ZigBee use Friss equation for mobile node positioning. Friss equation is relating distance between nodes and power damping level. ZigBee network working localization algorithms use mobile object identifies. ZigBee used museum group guide [15].
 
-3.3. Bluetooth tracking of humans in an indoor environment
+** *3.3. Bluetooth tracking of humans in an indoor environment*
 
 An application to shopping mall visits Collecting data of spatio-temporal behaviors of individuals is being important in the developed world and this kind of applications has a wide domain range. In other words, these kind of applications can be applied on different type of companies, institutes and even malls because tracking data and analysis is necessary for all workplaces for environment management like crowd management, safety management and consumer research in marketing domain. In this study, the application covers in the area of marketing. However, the methodology that is used in this research is not limited for this domain. Main purpose of the project is tracking humans in an indoor environment and they discussed usability of application of Bluetooth technology according to their aims. [16]
 
@@ -78,7 +78,7 @@ Although there are a lot of methods for tracking individuals in an indoor enviro
 
 Project owners tested their study on tracking of humans in a shopping mall visits in a shopping mall which is in city center in Belgian and the duration of the study was three-week. 56 Bluetooth scanners were placed and during the study, analyzed collected data. As results of the study, it provided a real-life illustration of Bluetooth tracking in an indoor environment. The used methods more useful than other technologies like RFID and has a low cost. As an advantage of using Bluetooth technology is using MAC addresses against GPS because using MAC addresses cannot meet an identity of a person. Therefore, it is legal to use against using GPS tracking. As a conclusion, Bluetooth tracking is a successful methodology to collect information through wireless Bluetooth signals about spatio-temporal behaviors of individuals. [16]
 
-** 4. References*
+** *4. References*
 
 [1]- Subedi, S., Kwon, G. R., Shin, S., Hwang, S. S., & Pyun, J. Y. (2016, July). Beacon based indoor positioning system using weighted centroid localization approach. In Ubiquitous and Future Networks (ICUFN), 2016 Eighth International Conference on (pp. 1016-1019). IEEE.
 
