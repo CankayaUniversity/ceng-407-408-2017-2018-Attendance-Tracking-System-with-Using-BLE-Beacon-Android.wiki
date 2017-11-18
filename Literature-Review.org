@@ -1,4 +1,4 @@
-** A Review of The BLE Beacon Device and Its Technologies*
+*A Review of The BLE Beacon Device and Its Technologies*
 
 *Melihsah Akin, Berkan Gurel and Mertcan Kokcur*
 
