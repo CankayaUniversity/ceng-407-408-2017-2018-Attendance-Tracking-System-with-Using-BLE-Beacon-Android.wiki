@@ -6,11 +6,11 @@
 
 *18,11,2017, Version 0.3*
 
-** Abstract*
+* *Abstract*
 
-** 1.Introduction*
+* *1.Introduction*
 
-** 2.What Is BLE Beacon?*
+* *2.What Is BLE Beacon?*
 
  [1]Following the position of the someone or indicating the location of the buildings in indoor and outdoor places, Global Positioning System has been an only technology option for years. However, for the indoor positioning, GPS is not beneficial because it requires untainted signals from some satellites. Naturally, buildings can’t provide this requirement. Although we can detect the position of people in the meaning of coordinates, we can’t detect the position of them when they are inside the building while we are using the GPS technology. Consequently, a new technology is produced called “Indoor Positioning System(IPS)”. This technology provides tracking the people when they are inside. To be able to implement this technology, Bluetooth Low Energy(BLE) can be used for IPS. BLE signals are used for detecting the position of someone inside the building with a short-range wireless transmission to ensure low energy consumption and small sized devices. [2]For processing and implementing these signals, a device is produced that is called “BLE Beacon”. BLE Beacon devices can be called as “super-small” computers with Bluetooth radios. 
 
