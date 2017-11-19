@@ -84,7 +84,7 @@ Although there are a lot of methods for tracking individuals in an indoor enviro
 
 Project owners tested their study on tracking of humans in a shopping mall visits in a shopping mall which is in city center in Belgian and the duration of the study was three-week. 56 Bluetooth scanners were placed and during the study, analyzed collected data. As results of the study, it provided a real-life illustration of Bluetooth tracking in an indoor environment. The used methods more useful than other technologies like RFID and has a low cost. As an advantage of using Bluetooth technology is using MAC addresses against GPS because using MAC addresses cannot meet an identity of a person. Therefore, it is legal to use against using GPS tracking. As a conclusion, Bluetooth tracking is a successful methodology to collect information through wireless Bluetooth signals about spatio-temporal behaviors of individuals. [16]
 
-** *4. References*
+* *4. References*
 
 [1]- Subedi, S., Kwon, G. R., Shin, S., Hwang, S. S., & Pyun, J. Y. (2016, July). Beacon based indoor positioning system using weighted centroid localization approach. In Ubiquitous and Future Networks (ICUFN), 2016 Eighth International Conference on (pp. 1016-1019). IEEE.
 
