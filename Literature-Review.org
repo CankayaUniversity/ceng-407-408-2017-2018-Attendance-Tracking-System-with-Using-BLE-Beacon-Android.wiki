@@ -4,9 +4,11 @@
 
 *Department of Computer Engineering, Cankaya University*
 
-*18,11,2017, Version 0.4*
+*18,11,2017, Version 0.5*
 
 * *Abstract*
+
+By the development of mobile phones, the features that mobile technologies are increased rapidly. One of these features is Bluetooth Technologies and their literature is growing as a part of computer science. Our research covers BLE (Bluetooth Low Energy) Beacon Technology and tracking student attendance data by using this technology and Android platform to develop mobile application to be available for students who are using Android mobile phones. In this paper, we study and mention BLE Beacon Technology and related technologies like Beacon Proximity Technologies and Windows Communication Foundation to understand how multi-platform systems work and communicate simultaneously. Moreover, we survey major mobile application platforms; Android and IOS. We identify and state three related studies on tracking data with Bluetooth Technologies and methodologies that are using.
 
 * *1.Introduction*
 
