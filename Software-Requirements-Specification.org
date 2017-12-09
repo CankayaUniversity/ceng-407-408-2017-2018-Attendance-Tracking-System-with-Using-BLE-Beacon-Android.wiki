@@ -1,3 +1,14 @@
+** Software Requirements Specification*
+
+** *Attendance Tracking System with Using BLE Beacon and Android Platform*
+
+
+Melihsah Akin, Berkan Gurel and Mertcan Kokcur
+
+Department of Computer Engineering, Cankaya University
+
+10,12,2017, Version 0.5
+
 * *1.	INTRODUCTION*
 
 ** *1.1.	Purpose*
@@ -9,43 +20,66 @@ The purpose of this paper is explaining the application which is called Attendan
 	In most universities, tracking the attendance in lectures is processed by sheets that includes students’ id numbers, names, surnames and signs but this method has many disadvantages. Mostly, students sign for their friends which do not attend to the lectures and if the lecturers do not count the class and compare the number of signs with the number of students in the class, students who not attend the lectures may be counted as they are in class. Additionally, if the attendance paper is lost, lecturer may have in trouble for deciding which student does not attend the lectures properly. Because of these reasons, our system has become necessary to develop.
 
 	The purpose of the project is designing and implementing the system that will be used for attendance tracking using BLE Beacon devices as hardware device and an application for mobile phones in Android platform and a web application as software. This project aims to enhance the quality of tracking the attendances on lectures and decrease the workload on lecturers. To be able to do that, students’ phones and the system shall have an interaction. This interaction is going to be provided with BLE Beacon devices which are going to be placed in classes. To interpret this interaction, mobile and web application are going to be developed. A mobile application is going to be developed to decide which student is in the class and provide neat information for attendance status to the students. On the other hand, a web application is going to be developed for providing the three kinds of report; daily, weekly, and attendance % of each student in whole semester.
-There are four actors in this system which are student, lecturer, admin, and BLE Beacon device and there are two modes in system which are regular and secure mode. Regular mode is related with the lectures that automatically tracks the attendances. Secure mode is related with the exams and it has an additional feature that students must take the picture of themselves and send it to the system. Our first type of actor is student and students shall register the system at the beginning of the semester, and choose the courses which they take. Additionally, students shall see total hours that they attend for each course and see the notifications from lecturers. Second type of actor is lecturer and lecturers also shall register to the system and enter the courses and the sections of the course which they give. Third type of actor is admin and admin shall maintain the system. Fourth type of the actor is BLE Beacon device and BLE Beacon device shall decide which phones is in the range, which phones stay in the range with the necessary time amount and which phone belongs to which student during the both lectures and exams. Then, BLE Beacons shall send this information to the system to be tracked for each student. 
+There are three actors in this system which are student, lecturer and admin and there are two modes in system which are regular and secure mode. Regular mode is related with the lectures that automatically tracks the attendances. Secure mode is related with the exams and it has a feature that students must take the picture of themselves and send it to the system. Our first type of actor is student and students shall register the system at the beginning of the semester, and choose the courses which they take. Additionally, students shall see total hours that they attend for each course and see the notifications from lecturers. Second type of actor is lecturer and lecturers also shall register to the system and enter the courses and the sections of the course which they give. Third type of actor is admin and admin shall re-organize the relation between students or lecturers and courses if it is necessary.
+
+** *1.3.	Glossary*
+
+*Term*	        *Definition*
+
+BLE Beacon	The device that sends Bluetooth signals with low energy.
+
+*Stakeholders*	*Any person or company who has rights on the project.*
+
+Software Development  Terminology that defines the phases of the software development.
+
+Lifecycle	
+	
+
+** *1.4.	Overview of the Document*
+
+In first part of the document, we mentioned and discussed about the main aspects of the Tracking System. We described our problem and our solution that is created by us to solve this problem. The second part of the document describes the functionalities of the system in terms of the technical terminology to provide a specific information for developers. Second part also includes our development methodology while we are developing the system and the perspective of our system.
+
+ 
 
 * *2.	OVERALL DESCRIPTION*
 
-** *2.1.	Product Perspective*
+** * 2.1.    Product Perspective*
 
-*** *2.1.1. Development Methodology*
+Tracking Attendance System is the approach that has purpose of decreasing the workload of the lecturers while they are tracking the attendance in lectures and try to provide a more secure attendance tracking for both students and lecturers. The project basically has two modes: Regular Mode and Secure Mode.
 
-We have planned to use one of the agile software development methodology and we think that Scrum methodology is the most beneficial methodology for this project. Scrum has its own features which is dividing the workload into sprints and each sprint should be completed within the same period which is performed 30 days on average. After each sprint, a part of project has been done and every part of project has been certified by customer. Additionally, in Scrum, there are 15 minutes daily meetings before the work. In these meetings, team can have a chance to discuss about the sprint and its workload. 
+Regular mode has the features that automatically tracks the attendance with using Bluetooth Low Energy (BLE) signals and the mobile application that works with BLE signals. Regular mode is designed for tracking the attendance in the lectures. Secure mode has only feature that the students should take a picture of themselves and update to the system. Moreover, secure mode is designed for tracking the attendance in exams.
 
-Despite the disadvantages, Scrum provides to solve the most difficult issue which is the changing in the requirements and the complexity comes from changing in the requirements that the development teams and companies must always cope with. In every software project, requirements do not stay as they were at the beginning, stakeholders always try to change the requirements and this issue is the most difficult issue that companies and development teams deal with. In agile methodologies and in especially Scrum methodology, changing in the requirements can be easily handled because when the work is divided into sub-works, requirements that should be done also divided into the small parts. So, when a change should be done in some requirements, instead of changing the whole project’s process, changing the sprints’ workload does not provide a huge complexity in project. Thus, project can be easily handled and processed by development team with a small amount of complexity.
+* *2.1.1. Development Methodology*
 
-** *2.2. 	User Characteristic*
+We have planned to use Incremental Software Development Methodology (ISDM) to build our system. ISDM basically includes the following idea: Build every module of the system on the existing modules. In Software Development Lifecycle (SDL), there are four parts which are Requirements Specification, Design, Testing and Maintenance and most common issue in this cycle is managing the complexity of the project. Complexity usually occurs when there is a change in the Requirements Specification phase and if this change occurs in the later phases of project, re-organizing the existing project can be hard to handle. To be able to deal with this complexity, ISDM is beneficial because project is implemented module by module and if there is a change in one module, it is easier to interfere to the change. Thus, the approach of “Build one module to the existing modules” is the best way to interfere and handle the complexity in the projects’ SDL. Moreover, ISDM provides the chance of dealing with and correcting the bugs and errors that can be occurred in every phase of SDL in the earlier phases. Thus, the product at the end can include less bugs and errors and with this kind of product, it is easier to attract the stakeholders.
+
+
+
+** *2.2. 	User Characteristics*
 
 *** *2.2.1. Students*
 
-*2.2.1.1.* Student must be a student at Çankaya University. 
+2.2.1.1. Student must be a student at Çankaya University. 
 
-*2.2.1.2.* Student must take the related courses in the semester.
+2.2.1.2. Student must take the related courses in the semester.
 
-*** *2.2.2. Teachers*
+*** *2.2.2. Lecturers*
 
-*2.2.2.1.* Teacher must be a lecturer at Çankaya University.
+2.2.2.1. Lecturer must be a lecturer at Çankaya University.
 
-*2.2.2.2.* Teacher must give the related courses in the semester.
+2.2.2.2. Lecturer must give the related courses in the semester.
 
-*2.2.2.3.* Teacher must know how to use the system.
+2.2.2.3. Lecturer must know how to use the system.
 
 *** *2.2.3. Admin*
 
-*2.2.3.1.* Admin must be employee at Çankaya University.
+2.2.3.1. Admin must be employee at Çankaya University.
 
-*2.2.3.2.* Admin must have knowledge of software maintenance process.
+2.2.3.2. Admin must have knowledge of software maintenance process.
 
-*2.2.3.3.* Admin must have enough authority to edit user data on the software.
+2.2.3.3. Admin must have enough authority to edit user data on the software.
 
-*2.2.3.4.* Admin must have knowledge of Android operating system.
+2.2.3.4. Admin must have knowledge of Android platform.
 
 * *3.  	REQUIREMENTS SPECIFICATION*
 
@@ -57,7 +91,7 @@ Despite the disadvantages, Scrum provides to solve the most difficult issue whic
 
 *** *3.1.2. Hardware Interfaces*
 
-	Due to BLE beacon is a Bluetooth Technology, our application will require working Bluetooth hardware on the mobile phones of students.
+	Due to BLE Beacon is a Bluetooth Technology, our application will require working Bluetooth hardware on the mobile phones of students.
 
 *** *3.1.3. Software Interfaces*
 
@@ -71,22 +105,423 @@ Despite the disadvantages, Scrum provides to solve the most difficult issue whic
 
 *** *3.2.1. Login System Use Case*
 
-//TODO
+	*Use Case:*
+
+•	*Login as Admin*
+
+•	*Login as Lecturer*
+
+•	*Login as Student*
+
+•	*Change password*
+
+•	*Logout*
+
+Diagram:
+
+[[https://i.hizliresim.com/RO5l4R.png]] 
+
+/Fig.1: Login System’s Use Case Diagram/
+
+*Brief Description:*
+
+In Login System Use Case diagram (Fig.1) identifies the operations which can be used by whether admin, lecturer or student. Lecturers are able to use login as lecturer function. Students are able to use login as student and change password functions. Admins are able to use login as admin function. Apart from these, all students, lecturers and admins are able to use logout function.
+
+*Initial Step by Step Description:*
+
+1.	Student shall login the system with appropriate id and password.
+
+1.1.	If id or password is invalid, student should re-login.
+
+2.	Lecturer shall login the system with the e-mail and password.
+
+2.1.	If a password is invalid for the lecturer e-mail, lecturer should re-login.
+
+3.	Admin shall login with the appropriate username and password.
+
+3.1.	If a password or username is invalid, admin should re-login.
+
+4.	If student selects change password button, the system asks the e-mail address that related with student’s account.
+
+4.1.	System shall send a message which includes a random generated code with 6-digits to the student’s phone which is identified in the system for changing the password.
+
+4.2.	A changing password interface shall be called for entering the code that is sent to the student’s phone.
+
+4.3.	Student shall enter the code within 2 minutes into the changing password interface.
+
+5.	All lecturers, students and admins shall log out from the system properly.
 
 *** *3.2.2. Registration System Use Case*
 
-//TODO
+Use Case:
 
-*** *3.2.3. Tracking Attendance Use Case*
+•	*Register as student*
 
-//TODO
+•	*Register as lecturer*
 
-*** *3.2.4. Secure Mode Use Case*
+*Diagram:*
+ 
+[[https://i.hizliresim.com/JOgyGQ.png]]
 
-//TODO
+/Fig.2: Registration System’s Use Case Diagram	/
 
-*** *3.2.5. Regular Mode Use Case*
+*Brief Description:*
 
-//TODO
+	In Registration Use Case diagram (Fig.2) shows that the functions which can be used by lecturers and students. Students are able to use the register as student function, lecturers are able to use register as lecturer function.
 
-*** *3.2.6. Course Validation Use Case*
+
+
+*Initial Step by Step Description:*
+
+1.	Student shall press the “Register as student” button.
+
+1.1.	 Student shall enter the name as string, surname as string, id number with 9-digits integer.
+
+1.2.	 Student shall enter a password as string.
+
+1.3.	 Password shall contain at least 6 characters including at least one number, one upper case letter and at least one special character from the following special characters: “.”, “- “, “_”, “!” and “*”.
+
+1.4.	 Student may enter an optional e-mail address as string.
+
+1.5.	 If student do not enter an e-mail address, system shall create an e-mail address from the school number of the student.
+
+1.6.	 System shall detect the phone number of the student and record it to the database as 11-digit integer.
+
+2.	Lecturer shall press the “Register as lecturer” button.
+
+2.1.	 Lecturer shall enter the name as string, surname as string, e-mail as string.
+
+2.2.	 Lecturer shall enter a password as string.
+
+2.3.	 Password shall contain at least 6 characters including at least one number, one upper case letter and at least one special character from the following special characters: “.”, “- “, “_”, “!” and “*”.
+
+
+
+*** *3.2.3. Regular Attendance Tracking Use Case*
+
+*Use Case:*
+
+•	*Initiate Bluetooth Detection Service*
+
+•	*Detect BLE Signals*
+
+•	*Capture Time Log Entry*
+
+•	*Record Logs to database*
+
+•	*Show Attendance Logs*
+
+*Diagram:*
+ 
+[[https://i.hizliresim.com/Ey14jB.png]]
+
+/Fig.3: Use Case Diagram of Regular Attendance Tracking/
+
+
+*Brief Description:*
+
+In Regular Attendance Tracking Use Case diagram (Fig.3) shows that the functions which can be used by students and lecturers. Students are able to use the Initiate Bluetooth Detection Service function and lecturers are able to use Show Attendance Logs function. All students and lecturers must be logged in into the system.
+
+*Initial Step by Step Description:*
+
+1.	Student shall initiate Bluetooth detection service.
+
+2.	After Bluetooth detection service is initiated, the system detects BLE Beacon signals.
+
+2.1.	Beacon shall send signals within range of thirty (30) meters square.
+
+2.2.	Beacon shall send signals every sixty (60) seconds.
+
+3.	When the device detects, BLE Beacon signals,
+
+3.1.	System shall capture time log entry and related student attributes.
+
+3.2.	System shall record captured data on a database system.
+
+3.3.	If a student information is gathered at least forty (40) minutes, system shall record the student as attended in the class.
+
+4.	Lecturers are able to track students who are attending the class activity.  
+
+*** *3.2.4. Secure Attendance Tracking Use Case*
+
+*Use Case:*
+
+•	*Take Photograph*
+
+•	*Upload Photograph*
+
+•	*Show Photograph*
+
+•	*Take Attendance*
+
+*Diagram:*
+
+[[https://i.hizliresim.com/WGOLdQ.png]]
+ 
+/Fig.4: Use Case Diagram of Secure Attendance Tracking/
+
+
+*Brief Description:*
+
+In Secure Attendance Tracking Use Case diagram (Fig.4) shows that the functions which can be used by students and lecturers. Students are able to use Take Photograph and Upload Photograph functions and lecturers are able to use Show Photograph and Take Attendance functions. All students and lecturers must be logged in into the system.
+
+*Initial Step by Step Description:*
+
+1.	Student shall take a photograph of him/her face.
+
+2.	After he/she takes the photograph, taken photograph shall be uploaded to the server.
+
+3.	Lecturer shall check if the photograph is matches with the student.
+
+4.	If the lecturer agrees, he/she can mark the student as in the class.
+
+
+*** *3.2.5. Reporting Attendance Use Case*
+
+*Use Case:*
+
+•	*Select Course*
+
+•	*Show Daily Report*
+
+•	*Show Weekly Report*
+
+•	*Show Report for Semester*
+
+•	*Show Report for Student*
+
+*Diagram:*
+ 
+[[https://i.hizliresim.com/rJbo7P.png]]
+
+/Fig.5: Use Case Diagram of Reporting Attendance/
+
+
+*Brief Description:*
+
+In Reporting Attendance Use Case diagram (Fig.5) shows that the functions which can be used by lecturers and students. Lecturers are able to use the following functions: Daily report, weekly report and report for semester. Students are able to use the report for student function. All lecturers and students must be logged into the system.
+
+*Initial Step by Step Description:*
+
+1.	Lecturer shall select the course from the list of courses that s/he gives.
+
+2.	Lecturer shall select daily report, weekly report or report for semester.
+
+2.1.	If lecturer selects the daily report,
+
+2.1.1.	A calendar shall be displayed on interface.
+
+2.1.2.	Lecturer shall see daily attendance status for the selected course shall be displayed on the interface with students’ ids, names, surnames and number of hours that each student attended to the course in selected date from the calendar.
+
+2.2.	If lecturer selects the weekly report,
+
+2.2.1.	A week list shall be displayed on interface.
+
+2.2.2.	Lecturer shall see weekly attendance status for the selected course shall be displayed on the interface with students’ ids, names, surnames and number of hours that each student attended to the course in selected week from week list.
+
+2.3.	If lecturer selects the show report for semester, attendance percentage of each student shall be displayed on interface with including students’ names, surnames and id numbers.
+
+3.	Students can only see their individual attendance information for all courses that are taken by him/her.
+
+
+*** *3.2.6. Course Assignment for Lecturers Use Case*
+
+*Use Case:*
+
+•	*Select Courses*
+
+•	*Select Sections*
+
+•	*Save*
+
+*Diagram:*
+
+[[https://i.hizliresim.com/3p4n05.png]]
+ 
+/Fig.6: Use Case Diagram of Course Assignment for Lecturers/
+
+
+
+*Brief Description:*
+
+In Course Assignment for Lecturers Use Case diagram (figure no) shows that the functions that lecturers can use for selecting the courses that they give. Lecturers are able to use following functions: Select Courses, Select Sections and Save. All lecturers must be logged in into the system.
+
+*Initial Step by Step Description:*
+
+1.	Lecturer shall select “Assign Courses” button from the interface.
+
+2.	System shall display a list of the open courses according to the lecturer’s department.
+
+3.	Lecturer shall select the courses from the list with ticking the checkboxes of each course.
+
+3.1.	When lecturer selects a new course, 
+
+3.1.1.	System shall open a pop-up window which includes the sections of selected course.
+
+3.1.2.	Lecturer shall select the sections that s/he attends for the semester.
+
+4.	After selection is finished, lecturer shall press the “Save” button.
+
+5.	System shall record this set of data into “Lecturers” table of Database System
+
+
+*** *3.2.7. Course Assignment for Students Use Case*
+
+*Use Case:*
+
+•	*Select Courses*
+
+•	*Select Sections*
+
+•	*Save*
+
+*Diagram:*
+
+ [[https://i.hizliresim.com/d7VAyr.png]]
+
+/Fig.7: Use Case Diagram of Course Assignment for Students/
+
+
+*Brief Description:*
+
+In Course Assignment for Students Use Case diagram (Fig.7) shows that the functions that students can use for selecting the courses that they take. Students are able to use following functions: Select Courses, Select Sections and Save. All students must be logged in into the system.
+
+
+*Initial Step by Step Description:*
+
+1.	Student shall select “Assign Courses” button from the interface.
+
+2.	System shall display a list of the all open courses in the semester.
+
+3.	Student shall select the courses from the list with ticking the checkboxes of each course.
+4.1. When student selects a new course,
+
+4.1.1.  System shall open a pop-up window for the sections of selected course.
+
+4.1.2. Student shall select the section that s/he attends in the semester for selected course.
+
+4.	After selection is finished, student shall press the “Save” button.
+
+5.	System shall save this set of data into “Students” table of Database System.
+
+
+*3.2.8. Administration System Use Case*
+
+*Use Case:*
+
+•	*Delete Student Account*
+
+•	*Delete Lecturer Account*
+
+•	*Show List of Students*
+
+•	*Search Student*
+
+•	*Add Course Assignment*
+
+•	*Update Course Assignment*
+
+•	*Delete Course Assignment*
+
+•	*Search Lecturer*
+
+•	*Delete Admin*
+
+•	*Create New Admin*
+
+
+
+*Diagram:*
+
+[[https://i.hizliresim.com/lbg6nE.png]]
+ 
+/Fig.8: Use Case Diagram of Administration System/
+
+*Brief Description:*
+
+In Administration System Use Case diagram (Fig.8) shows that admins are able to use following functions: Delete Student, Delete Lecturer, Delete Admin, Create New Admin, Change Admins’ Attributes. Each admin must be logged in into the system with their usernames and passwords before using these functions.
+
+*Initial Step by Step Description:*
+
+1.	System shall display a menu-based interface when admin logins to the system.
+
+2.	Admin shall select the option from the menu-based interface by clicking the buttons.
+
+2.1.	 If admin selects Manage Student Attributes,
+
+2.1.1.	System shall display a search box and admin can search the student by student ID or student name or surname.
+
+2.1.2.	System shall also display a list of students that their phone number could not be recorded at the registration and admin can select the student to manage attributes.
+
+2.1.3.	A list of students that is related with searched value shall be displayed.
+
+2.1.4.	After a student is selected, admin can manage attributes of the student.
+
+2.1.4.1.	 Admin can delete relationship between the student and a course or section.
+
+2.1.4.2.	 Admin can update relationship between the student and a course or section.
+
+2.1.4.3.	Admin can add a relationship of courses or sections for students.
+
+2.1.4.4.	Admin can delete the student information from the system.
+
+2.2.	 If admin selects Manage Lecturer,
+
+2.2.1.	System shall display a search box and admin can search the lecturer by lecturer name or department.
+
+2.2.2.	A list of lecturers that is related with searched value shall be displayed.
+
+2.2.3.	After a lecturer is selected, admin can manage attributes of the lecturer.
+
+2.2.3.1.	 Admin can add a relationship of courses and sections for the lecturer.
+
+2.2.3.2.	 Admin can delete relationship between the lecturer and a course or section that is given by the lecturer.
+
+2.2.3.3.	 Admin can update relationship between the lecturer and a course or section.
+
+2.2.3.4.	 Admin can delete the lecturer from the system with a required validation code.
+
+2.3.	 If admin selects Delete Admin,
+
+2.3.1.	System shall display a list of admins and admin can select and delete admin that is wanted to be deleted with a validation code.
+
+2.4.	 If admin selects Create New Admin,
+
+2.4.1.	System shall display an interface that includes the following text fields: Name, Surname, E-mail Address, Username, and Password.
+
+2.4.1.1.	 Name, surname and e-mail address attributes must be a string.
+
+2.4.1.2.	 Username attribute must be string a unique name and without starting with a number or special character.
+
+2.4.1.3.	 Password attribute must be string including one number, one upper-case letter and one special character from the fallowing special characters: “.”, “- “, “_”, “!” and “*”.
+
+** *3.3. Performance Requirement*
+
+A mobile application must run without any latency to provide fast and user-friendly usability for students, lecturers and admins. Every function of system must response within 3.5 seconds. In case of reporting, the response time of the system may increase up to 5 seconds because in some courses, number of students can be high.
+
+** *3.4. Software System Attributes*
+
+*** *3.4.1. Portability*
+
+•	Tracking System must work in every class which has BLE Beacon device.
+
+•	Tracking System is designed for the devices with Android version 5.1 and above, so Tracking System must work properly with the possible new versions of Android platform.
+
+*** *3.4.2. Performance*
+
+•	Appearance time of the interfaces should not be more than 2 seconds.
+
+•	Saving time of the new or changed information should not be more than 2.5 seconds.
+
+*** *3.4.3. Usability*
+
+•	When the users such as students or lecturers enters their attributes wrong, an error message should be displayed that explains the reason why the users failed.
+
+*** *3.4.4. Adaptability*
+
+*** *3.4.5. Scalability*
+
+3.5. Safety Requirement
+
+	Since Tracking System is not required any body movement to work properly, there is no safety requirement.
+
