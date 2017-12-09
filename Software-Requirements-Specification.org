@@ -43,7 +43,7 @@ In first part of the document, we mentioned and discussed about the main aspects
 
 * *2.	OVERALL DESCRIPTION*
 
-** * 2.1.    Product Perspective*
+** *2.1.    Product Perspective*
 
 Tracking Attendance System is the approach that has purpose of decreasing the workload of the lecturers while they are tracking the attendance in lectures and try to provide a more secure attendance tracking for both students and lecturers. The project basically has two modes: Regular Mode and Secure Mode.
 
