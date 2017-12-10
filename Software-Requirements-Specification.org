@@ -140,7 +140,7 @@ We have planned to use Incremental Software Development Methodology (ISDM) to bu
 
 2.2.2.3. Lecturer must know how to use the system.
 
-*** *2.2.3. Admin*
+*** *2.2.3. Admins*
 
 2.2.3.1. Admin must be employee at Çankaya University.
 
