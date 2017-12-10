@@ -163,7 +163,7 @@ Use Case:
  
 [[https://i.hizliresim.com/JOgyGQ.png]]
 
-/Fig.2: Registration System’s Use Case Diagram	/
+/Fig.2: Registration System’s Use Case Diagram/
 
 *Brief Description:*
 
@@ -525,7 +525,7 @@ A mobile application must run without any latency to provide fast and user-frien
 
 •	All actors of the system must be warned when there is a change in the system.
 
-3.5. Safety Requirement
+** *3.5. Safety Requirement*
 
 	Since Tracking System is not required any body movement to work properly, there is no safety requirement.
 
