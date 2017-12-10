@@ -64,7 +64,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#327-course-assignment-for-students-use-case][3.2.7. Course Assignment for Students Use Case]]
 
-3.2.8. Administration System Use Case
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#328-administration-system-use-case][3.2.8. Administration System Use Case]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#33-performance-requirement][3.3 Performance Requirement]]
 
