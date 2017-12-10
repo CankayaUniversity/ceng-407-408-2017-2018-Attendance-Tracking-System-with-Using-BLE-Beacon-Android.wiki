@@ -98,18 +98,7 @@ There are three actors in this system which are student, lecturer and admin and 
 
 ** *1.3.	Glossary*
 
-*Term*	        *Definition*
-
-BLE Beacon	The device that sends Bluetooth signals with low energy.
-
-*Stakeholders*	*Any person or company who has rights on the project.*
-
-Software Development  Terminology that defines the phases of the software development.
-
-Lifecycle
-
 | *Term * | *Definition* |
-| ------------- | ------------- |
 | BLE Beacon    | The device that sends Bluetooth signals with low energy. |
 | Stakeholders  | Any person or company who has rights on the project.  |
 | Software Development Lifecycle |  Terminology that defines the phases of the software development. |	
