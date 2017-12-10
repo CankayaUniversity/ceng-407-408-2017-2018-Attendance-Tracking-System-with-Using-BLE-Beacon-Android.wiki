@@ -16,71 +16,71 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#11purpose][1.1. Purpose]]
 
-1.2 Scope of Project 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#12scope-of-project][1.2. Scope of Project]]
 
-1.3 Glossary  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#13glossary][1.3. Glossary]]
 
-1.4 Overview of the Document  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#14overview-of-the-document][1.4. Overview of the Document]]
 
-2. OVERALL DESCRIPTION 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#2overall-description][2. OVERALL DESCRIPTION]]
 
-2.1 Product Perspective 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#21----product-perspective][2.1. Product Perspective]]
 
-2.1.1. Development Methodology  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#211-development-methodology][2.1.1. Development Methodology]] 
 
-2.2 User Characteristic  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#22-user-characteristics][2.2. User Characteristics]]
 
-2.2.1. Students 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#221-students][2.2.1. Students]]
 
-2.2.2. Lecturers  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#222-lecturers][2.2.2. Lecturers]] 
 
-2.2.3. Admins
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#223-admin][2.2.3. Admins]]
 
-3. REQUIREMENTS SPECIFICATION
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#3--requirements-specification][3. REQUIREMENTS SPECIFICATION]]
 
- 3.1 External Interface Requirements 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#31-external-interface-requirements][3.1. External Interface Requirements]]
 
- 3.1.1. User interfaces 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#311-user-interfaces][3.1.1. User Interfaces]]
 
-3.1.2. Hardware interfaces 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#312-hardware-interfaces][3.1.2. Hardware Interfaces]]
 
-3.1.3. Software interfaces  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#313-software-interfaces][3.1.3. Software Interfaces]]  
 
-3.1.4. Communications interfaces 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#314-communications-interfaces][3.1.4. Communications interfaces]] 
 
-3.2 Functional Requirements
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#32-functional-requirements][3.2 Functional Requirements]]
 
-3.2.1. Login System Use Case 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#321-login-system-use-case][3.2.1. Login System Use Case ]]
 
-3.2.2. Registration System Use Case 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#322-registration-system-use-case][3.2.2. Registration System Use Case ]]
 
-3.2.3. Regular Attendance Tracking Use Case 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#323-regular-attendance-tracking-use-case][3.2.3. Regular Attendance Tracking Use Case ]]
 
-3.2.4. Secure Attendance Tracking Use Case
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#324-secure-attendance-tracking-use-case][3.2.4. Secure Attendance Tracking Use Case]]
 
-3.2.5. Reporting Attendance Use Case
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#325-reporting-attendance-use-case][3.2.5. Reporting Attendance Use Case]]
 
-3.2.6. Course Assignment for Lecturers Use Case
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#326-course-assignment-for-lecturers-use-case][3.2.6. Course Assignment for Lecturers Use Case]]
 
-3.2.7. Course Assignment for Students Use Case
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#327-course-assignment-for-students-use-case][3.2.7. Course Assignment for Students Use Case]]
 
 3.2.8. Administration System Use Case
 
-3.3 Performance Requirement
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#33-performance-requirement][3.3 Performance Requirement]]
 
- 3.4 Software System attributes 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#34-software-system-attributes][ 3.4 Software System attributes ]]
 
-3.4.1. Portability  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#341-portability][3.4.1. Portability ]] 
 
-3.4.2. Performance
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#342-performance][3.4.2. Performance]]
 
- 3.4.3. Usability
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#343-usability][ 3.4.3. Usability]]
 
- 3.4.4. Adaptability  
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#344-adaptability][ 3.4.4. Adaptability ]] 
 
-3.4.5. Scalability 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#345-scalability][3.4.5. Scalability ]]
 
-3.5 Safety Requirement 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#35-safety-requirement][3.5 Safety Requirement]]
 
    
 * *1.	INTRODUCTION*
@@ -227,7 +227,7 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 
 *** *3.2.2. Registration System Use Case*
 
-Use Case:
+*Use Case:*
 
 •	*Register as student*
 
