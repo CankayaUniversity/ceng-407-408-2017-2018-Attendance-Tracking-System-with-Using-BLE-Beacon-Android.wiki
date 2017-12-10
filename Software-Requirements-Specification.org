@@ -34,7 +34,7 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#222-lecturers][2.2.2. Lecturers]] 
 
-[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#223-admin][2.2.3. Admins]]
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#223-admins][2.2.3. Admins]]
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#3--requirements-specification][3. REQUIREMENTS SPECIFICATION]]
 
