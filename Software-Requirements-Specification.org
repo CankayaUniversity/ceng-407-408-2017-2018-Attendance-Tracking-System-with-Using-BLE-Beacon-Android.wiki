@@ -3,11 +3,11 @@
 ** *Attendance Tracking System with Using BLE Beacon and Android Platform*
 
 
-Melihsah Akin, Berkan Gurel and Mertcan Kokcur
+*Melihsah Akin, Berkan Gurel and Mertcan Kokcur*
 
-Department of Computer Engineering, Cankaya University
+*Department of Computer Engineering, Cankaya University*
 
-10,12,2017, Version 0.5
+*10,12,2017, Version 0.6*
 
 * *1.	INTRODUCTION*
 
@@ -519,7 +519,11 @@ A mobile application must run without any latency to provide fast and user-frien
 
 *** *3.4.4. Adaptability*
 
+•	Every corrected data that is entered by users must be saved in Database System in the appropriate tables of database.
+
 *** *3.4.5. Scalability*
+
+•	All actors of the system must be warned when there is a change in the system.
 
 3.5. Safety Requirement
 
