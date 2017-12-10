@@ -106,7 +106,13 @@ BLE Beacon	The device that sends Bluetooth signals with low energy.
 
 Software Development  Terminology that defines the phases of the software development.
 
-Lifecycle	
+Lifecycle
+
+| *Term * | *Definition* |
+| ------------- | ------------- |
+| BLE Beacon    | The device that sends Bluetooth signals with low energy. |
+| Stakeholders  | Any person or company who has rights on the project.  |
+| Software Development Lifecycle |  Terminology that defines the phases of the software development. |	
 	
 
 ** *1.4.	Overview of the Document*
