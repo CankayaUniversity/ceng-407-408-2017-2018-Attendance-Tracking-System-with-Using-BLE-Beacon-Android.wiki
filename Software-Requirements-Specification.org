@@ -82,6 +82,24 @@
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Requirements-Specification#35-safety-requirement][3.5 Safety Requirement]]
 
+* *List of Figures*
+
+Figure 1 Login System Use Case
+
+Figure 2 Registration System Use Case
+
+Figure 3 Regular Attendance Tracking Use Case
+
+Figure 4 Secure Attendance Tracking Use Case
+
+Figure 5 Reporting Attendance Use Case
+
+Figure 6 Course Assignment for Lecturers Use Case
+
+Figure 7 Course Assignment for Students Use Case
+
+Figure 8 Administration Use Case
+
    
 * *1.	INTRODUCTION*
 
