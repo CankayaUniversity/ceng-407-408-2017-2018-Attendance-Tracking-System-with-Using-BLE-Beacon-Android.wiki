@@ -584,7 +584,7 @@ In Administration System Use Case diagram (Fig.8) shows that admins are able to 
 
 ** *3.3. Performance Requirement*
 
-A mobile application must run without any latency to provide fast and user-friendly usability for students, lecturers and admins. Every function of system must response within 3.5 seconds. In case of reporting, the response time of the system may increase up to 5 seconds because in some courses, number of students can be high.
+A mobile application must run without any latency to provide fast and user-friendly usability for students, lecturers and admins. Every function of system must respond within 3.5 seconds. In case of reporting, the response time of the system may increase up to 5 seconds because in some courses, number of students can be high.
 
 ** *3.4. Software System Attributes*
 
