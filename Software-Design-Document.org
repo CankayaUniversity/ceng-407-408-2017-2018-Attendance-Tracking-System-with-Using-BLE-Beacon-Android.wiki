@@ -6,7 +6,7 @@
 
 *Department of Computer Engineering, Cankaya University*
 
-*31,12,2017, Version 0.5*
+*31,12,2017, Version 0.7*
 
 * *Table of Contents*
 
@@ -57,8 +57,11 @@
 *List of Figures*
 
 Figure 1 Class Diagram of the Attendance Tracking System
+
 Figure 2 Activity Diagram of the Attendance Tracking System
+
 Figure 3 Database Diagram of the Attendance Tracking System
+
 Figure 4 Block Diagram of the Attendance Tracking System
 
 * *1.	INTRODUCTION*
