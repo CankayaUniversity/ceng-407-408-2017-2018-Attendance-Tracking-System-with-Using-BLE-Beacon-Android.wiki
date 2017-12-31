@@ -10,6 +10,22 @@
 
 * *Table of Contents*
 
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#1introduction][1. Introduction]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#11purpose][1.1. Purpose]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#12scope][1.2. Scope]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#13glossary][1.3. Glossary]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#14overview-of-the-document][1.4. Overview of the Document]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#15motivation][1.5. Motivation]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#2architectural-design][2. Architectural Design]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Software-Design-Document#21simulation-design-approach][2.1. Design Approach]]
+
 * *1.	INTRODUCTION*
 
 ** *1.1.	Purpose*
@@ -54,7 +70,7 @@ As a group of senior students in computer engineering department, we are interes
 
 * *2.	ARCHITECTURAL DESIGN*
 
-** *2.1.	Simulation Design Approach*
+** *2.1. Design Approach*
 
 We have planned to use Incremental Software Development Methodology (ISDM) to build our system. ISDM basically includes the following idea: Build every module of the system on the existing modules. In Software Development Lifecycle (SDL), there are four parts which are Requirements Specification, Design, Testing and Maintenance and most common issue in this cycle is managing the complexity of the project. Complexity usually occurs when there is a change in the Requirements Specification phase and if this change occurs in the later phases of project, re-organizing the existing project can be hard to handle. To be able to deal with this complexity, ISDM is beneficial because project is implemented module by module and if there is a change in one module, it is easier to interfere to the change. Thus, the approach of “Build one module to the existing modules” is the best way to interfere and handle the complexity in the projects’ SDL. Moreover, ISDM provides the chance of dealing with and correcting the bugs and errors that can be occurred in every phase of SDL in the earlier phases. Thus, the product at the end can include less bugs and errors and with this kind of product, it is easier to attract the stakeholders.
 
