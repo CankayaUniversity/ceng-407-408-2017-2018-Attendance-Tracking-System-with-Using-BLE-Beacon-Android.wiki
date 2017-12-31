@@ -1,0 +1,239 @@
+* *Software Design Document*
+
+
+*Attendance Tracking System with Using BLE Beacon and Android Platform*
+*Melihsah Akin, Berkan Gurel and Mertcan Kokcur*
+
+*Department of Computer Engineering, Cankaya University*
+
+*31,12,2017, Version 0.5*
+
+* *Table of Contents*
+
+* *1.	INTRODUCTION*
+
+** *1.1.	Purpose*
+
+The purpose of this Software Design Document is providing the details of project titled as “Attendance Tracking System with Using BLE Beacon”.
+
+The target audience is university students at Çankaya University. The application will provide opportunity to track course attendances of each students and report system for both lecturers and students. We aim to provide a mobile environment and take attendance with using BLE Beacon.
+
+The purpose of Attendance Tracking System project is to design and implement an easy to use mobile phone tracking system that is the ascertaining of the position or location of a mobile phone stationary for both lecturers and monitoring system. Attendance Tracking System will include two tracking modes which are regular and secure. In regular mode, students will log in to the system and after giving necessary permission for Bluetooth detection services, their phones will interact with the BLE Beacon continuously. If the student is in range that is prearranged, the system takes attendance for the student as attended in the class activity. In secure mode, students will be able to take and upload their face photographs and lecturers will be able to see them for taking attendance. 
+
+In order to better comprehension, this SDD includes various diagrams such as UML diagram of project, activity diagram and block diagram.
+
+** *1.2.	Scope*
+
+This document includes brief and complete description about the design of project which is named as Attendance Tracking System using BLE Beacon.
+
+Android Studio is benefited to create the all aspects of the mobile application. Android Studio is the platform that provides the Software Development Kit (SDKs) and Application Programming Interface(API) to create a mobile application for the Android devices. As a scripting language in Android Studio, Java will be used because there is no other programming language that can be used in Android Studio This platform does not allow to build applications for the iOS or any other operating systems. Thus, developers which work with Android Studio can have chance to focus on the Android operating system entirely. Moreover, Android Studio provides implementing interfaces. Thus, there is no necessity to use any other software programs to create graphical interfaces. Additionally, developers have a chance to build applications for any version of Android operating system. Since the Android operating system ensures the idea that all applications that can run in the lower versions can run in the higher versions, developers have no concern to develop the applications for the lower versions of Android operating system.
+
+Microsoft SQL Server Management Studio (SSMS) is utilized for managing the database of the system. It is a free platform which is developed by Microsoft for creating and handling the databases. Additionally, it contains many features such as connection can be created with the scripting editors which decrease the workload of developers. 
+
+Scripting part of the project is transpired with using Java scripts. Java is one of the most used programming language all around the world. Moreover, Java includes all aspects of the object-oriented programming approach so that the developers can create much more systems that almost encapsulated from the outside of the system. Additionally, creating and handling the exceptions is easier than the other object-oriented programming languages. Besides, developers which work with the Java do not have to use any other software. Java ensures its own interface libraries and with these libraries, building user-driven and purposive interfaces is easy to develop.
+
+** *1.3.	Glossary*
+
+| *Term *| *Definition* |
+| BLE Beacon | The device that sends Bluetooth signals with low energy |
+| Block Diagram | The type of schema which the components in the system are displayed in blocks. |
+| SDD	Software | Design Document. |
+| UML Diagram | It is a modelling language which is used in Software Engineering. |
+
+** *1.4.	Overview of the Document*
+
+Contents of the remaining chapters are explained below.
+
+Section 2 is Architectural Design which ensures brief information about the development phase of the project. This section also contains class diagram of the system and the architecture design. Architecture design contains following attributes which identifies following terminologies: Actors, pre-conditions, post-conditions, basic sequences, exceptions and priorities of each module of system.
+
+Section 3 is Use Case Realization. This section’s purpose is providing a brief explanation about components of the system. To be able to do that, Section 3 contains a block diagram of the system which is created according to the Software Requirements Specification document. Also, Section 3 provides a brief information of the each component in the block diagram.
+
+** *1.5.	Motivation*
+
+As a group of senior students in computer engineering department, we are interested in developing applications in Android operating system. Moreover, we always think over the software solutions about the problems that are occurred in our environment. So, we intended to assemble our both practical and theoretical experience in this project. We have chosen the Android Studio which is known by all group members as an Android development editor. To be able to track attendance in lecture halls, we have obtained BLE Beacon device and its Software Development Kit (SDK) and researched how it is implemented.
+
+* *2.	ARCHITECTURAL DESIGN*
+
+** *2.1.	Simulation Design Approach*
+
+We have planned to use Incremental Software Development Methodology (ISDM) to build our system. ISDM basically includes the following idea: Build every module of the system on the existing modules. In Software Development Lifecycle (SDL), there are four parts which are Requirements Specification, Design, Testing and Maintenance and most common issue in this cycle is managing the complexity of the project. Complexity usually occurs when there is a change in the Requirements Specification phase and if this change occurs in the later phases of project, re-organizing the existing project can be hard to handle. To be able to deal with this complexity, ISDM is beneficial because project is implemented module by module and if there is a change in one module, it is easier to interfere to the change. Thus, the approach of “Build one module to the existing modules” is the best way to interfere and handle the complexity in the projects’ SDL. Moreover, ISDM provides the chance of dealing with and correcting the bugs and errors that can be occurred in every phase of SDL in the earlier phases. Thus, the product at the end can include less bugs and errors and with this kind of product, it is easier to attract the stakeholders.
+
+*** *2.1.1.	Class Diagram*
+
+[[https://i.hizliresim.com/7y934N.jpg]]
+
+/Figure 1 Class Diagram of Attendance Tracking System/
+
+Figure 1 shows information about connection and relationships between the classes within the system. AttendanceSystem is the main class which contains other components of the other actors. It is responsible for taking attendance in the classroom either within regular or secure mode. Also, it is responsible for connections between other classes. Actor class represents all the users who use the system. Student class represents all students that are taking and attending courses and there will be interaction between Student and BLE Beacon device. Lecturer class describes all lecturers that are giving courses and want to take attendance with Attendance Tracking System. Admin class is for actor which manages and maintains the system. Course class includes data that is about courses such as course code, course name and sections related with the course. Classroom class represents a class where the attendance system works. AttendanceReport class describes an attendance report of a classroom. RegularMode is for the mode that is works with BLE Beacon. SecureMode represents the attendance mode which is based on photographs of the students.
+
+** *2.2.	Architecture Design of Attendance Tracking System*
+
+*** *2.2.1.	Profile Management*
+
+*Summary:* This system is used by student, lecturer and admin. Student, lecturer and admin can login the system, register, and update personal information and logout from the system.  Also, admin can delete an account, edit course assignments of other accounts and add a new admin.
+
+*Actor:* Student, Lecturer, Admin
+
+*Precondition:* User must run the program.
+
+*Basic Sequence:*
+
+1.	User must register if s/he does not have any account.
+
+2.	User shall login to the system by entering his/her mail address and password.
+
+3.	User can update his/her personal information by selecting profile button from main menu.
+
+4.	Admin can delete a user from the system by selecting delete user button from administration menu.
+
+5.	Admin can edit a user’s course assignment by selecting edit course assignment button from administration menu.
+
+6.	Admin can define a new admin to the system by selecting add new admin button from administration menu.
+
+7.	User can logout from the system by selecting exit button.
+
+*Exception:* Database error can be occurred.
+
+*Post Conditions:* None
+
+*Priority:* Low
+
+*** *2.2.2.	Course Assignment*
+
+Summary: Student and lecturer can make assignment for a course. Student must be taking the course and lecturer must be giving the course in the semester. 
+
+*Actor:* Student, Lecturer
+
+*Precondition:* User must be logged into the system.
+
+*Basic Sequence:*
+
+1.	User can select a course from the course list.
+
+2.	User can select a section for the course from the section list.
+
+3.	User can make assignment by selecting save button from the interface.
+
+*Exception:* Database error can be occurred.
+
+*Post Conditions:* None
+
+*Priority:* Low
+
+*** *2.2.3.	Regular Attendance Tracking System*
+
+*Summary:* Student can be marked as attended to a course activity by using BLE Beacon. Lecturer can track attendance information of all students in the current classroom.
+
+*Actor:* Student, Lecturer
+
+*Preconditions:* User must be logged into the system. Student must initiate Bluetooth detection service of his/her mobile phone.
+
+*Basic Sequence:*
+
+1.	Mobile phone of the student catch Bluetooth signal that is sent by BLE Beacon.
+
+2.	Received time of the signal is logged into the system with related student. 
+
+3.	If the student data is saved properly at least 40 minutes continuously, the system marks the student as attended class activity.
+
+4.	If the student data lost in 40 minutes, the system asks related lecturer to decide whether the student is attended or not. 
+
+5.	Lecturer can see a list of students in the class by selecting current classroom button.
+
+*Exception:* Database error can be occurred. BLE Beacon can have no power. Student can have an issue on Bluetooth service on his/her mobile phone.
+
+*Post Conditions:* None.
+
+*Priority:* High
+
+*** *2.2.4.	Secure Attendance Tracking System*
+
+*Summary:* Secure attendance tracking mode is used for exams for courses, to prevent students who attends exams for a different student. Student should take and upload his/her photograph to the server. Lecturer can check the photograph of the student and mark him/her as attended to the exam process.
+
+*Actor:* Student, Lecturer
+
+*Preconditions:* User must be logged into the system. Student should have a camera on his/her mobile phone.
+
+*Basic Sequence:*
+
+1.	Student can take his/her face photograph by selecting take photo button from the interface.
+
+2.	Student can upload the face photograph by selecting upload photo button from the interface.
+
+3.	Lecturer can see uploaded photographs by selecting current classroom button from the interface.
+
+4.	Lecturer can mark students as attended if the student and his/her photograph is properly matching by selecting approve buttons near the list of students in the current classroom.
+
+*Exception:* Database error can be occurred. There can be a connection error between student’s phone and the server. Student can have an issue with his/her camera.
+
+*Post Conditions:* None.
+
+*Priority:* High
+
+*** *2.2.5.	Reporting System*
+
+*Summary:* Student can trace his/her attendance information to the courses on whole semester. Moreover, lecturer can trace daily, weekly, monthly or yearly attendance information of the all students for the course which lecturer gives.
+
+*Actor:* Student, Lecturer
+
+*Preconditions:* User must be logged into the system.
+
+*Basic Sequence:*
+
+1.	Student can see only his/her attendance information on courses by selection course name from the reporting menu.
+
+2.	Lecturer can see attendance report of students for a specific course by selecting course name from the reporting menu.
+
+3.	Lecturer can change the report type as daily, weekly, monthly or yearly by selecting from a drop-down list.
+
+4.	Lecturer can see a student’s attendance report for a specific course that is given by the lecturer by typing the name of the student.
+
+*Exception:* Database error can be occurred.
+
+*Post Conditions:* None
+
+*Priority:* Medium
+ 
+** *2.3.	Activity Diagram*
+ 
+[[https://i.hizliresim.com/rJWz73.jpg]]
+
+/Figure 2 Activity Diagram of Attendance Tracking System/
+
+	Figure 2 shows how the regular attendance tracking system works as an activity diagram. After student log into the system will be shown to the student. The student shall initiate the Bluetooth detection service on his/her mobile phone for tracking attendance information with BLE Beacon. After that, the application shall detect Bluetooth signal that BLE Beacon sends. If the signal received properly, the application will capture current time log entry and save in the database with the related student ID number. This process will repeat itself during the class activity every 60 seconds. If the signal is not received properly, the system shall shutdown service.  
+
+** *2.4.	Database Diagram*
+ 
+[[https://i.hizliresim.com/PO8JgO.png]]
+
+/Figure 3 Database Diagram of Attendance Tracking System/
+
+	Figure 3 shows the database diagram of Attendance Tracking System. Admin, Lecturer and Student tables store actor information related with the statue in the system. Department table represents departments in the university and is consisted of department name and abbreviation of the department like CENG, ECE etc. Course table is consisted of course name, course code and includes information of related department with course. Course-Section_Relationship table stores sections of the courses. Taken_Lectures is represents taken courses of the students. When a student makes a course assignment this table will be used to match a student with a course and section. Given_Lectures table stores information of given courses by a lecturer. Similarly, with Taken_Lectures, when a lecturer makes a course assignment, this table will be used to store assignment data for lecturers. Classroom table is used to store general information of a classroom environment for a course. Attended_Students stores students who are attended to classroom activity. Thus, we can capture attended student list and also we can easily find absent students.
+
+* *3.	USE CASE REALIZATIONS*
+
+*Attendance Tracking System*
+ 
+[[https://i.hizliresim.com/g9dMBO.jpg]]
+
+/Figure 4 Components of Attendance Tracking System/
+
+** *3.1.	Brief Description of Figure 4*
+Components of the Attendance Tracking System are identified in Figure 4. All systems of the project are shown in the block diagram in the figure. There are three main modules of the system which have their own sub-modules.
+
+*** *3.1.1.	GUI Design*
+
+Creation purpose of the GUI design is providing the proper interaction between the user and the system. There are three sub-systems in GUI design and they are named as follows: Profile Management Menu, Reporting Menu and Course Assignment Menu. 
+
+In the Profile Management Menu model, admins, students and lecturers can update their accounts’ attributes such as e-mail addresses. Admins can create a new admin, delete the user and change the course assignment for user from this menu.
+In Reporting Menu model, attendance reports for each course can be reached and only students and lecturers can get these reports. Lecturer can see daily, weekly and a semester report for each course that s/he is assigned to. Also, lecturer can see the attendance report of a specific student who takes one of the lecturer courses. Student can see his/her attendance report for each course that s/he takes.
+
+Course Assignment Menu model provides a selection-based interface for both lecturers and students. Lecturer can select the courses and the sections of the courses that s/he gives. Also, student can select the courses that s/he takes in the semester. All of this information shall be stored in the appropriate tables and attributes in the Database System.
+
+*** *3.1.2.	Regular Mode Design*
+
+Creation purpose of this design is tracking the attendance with the BLE Beacon and the mobile application in the lectures. Regular Mode Design contains two sub-modules which are time control and connection result. In Time Control model, devices which detect the BLE signals are checked with the specific time amount whether they are still in range or not. According to results that consist of from this model, a decision is made in the Connection Result model. Users of the devices which stay in the range within the specified time period are counted as “Attended” by the system. If devices do not stay in the range within the same time period, users of that devices are counted as “Not attended” by the system.
+
+*** *3.1.3.	Secure Mode Design*
+
+Secure Mode Design model created for the exams so that attendance in the exams can be tracked in more confidential way. This model has one sub-module which is named as “Photograph Panel” and this sub-module contains two sub-modules which are “Taking Photograph” and “Checking Photograph”. In Taking Photograph module, students can take their photographs and upload these photographs to the system. Lecturers can see the taken photographs by students in the “Checking Photograph” module of the system.
