@@ -2,6 +2,7 @@
 
 
 *Attendance Tracking System with Using BLE Beacon and Android Platform*
+
 *Melihsah Akin, Berkan Gurel and Mertcan Kokcur*
 
 *Department of Computer Engineering, Cankaya University*
