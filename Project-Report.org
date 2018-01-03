@@ -8,6 +8,13 @@
 
 *10,12,2017, Version 0.6*
 
+* *TODO LIST*
+* *Introduction *
+* *Motivation *
+* *Problem Statement*
+* *Related Work*
+* *Solution Statement*
+
 * *2.Literature Research*
 
 * *2.1. Introduction*
