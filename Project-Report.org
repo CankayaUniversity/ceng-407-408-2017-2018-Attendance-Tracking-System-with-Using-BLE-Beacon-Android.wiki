@@ -40,11 +40,11 @@ The first work aims to create a new framework for indoor positioning to enhance 
 
 The tables below show the experimental results of the work. In Table 1, 55 locations are tried to estimate and 1181 scans are used. In Table 2, location number is increased to 56 and number of scans are 2294. Moreover, some methods are used in these experiments which are MAX, Redpin and Boosting. Boosting method is the method that is developed in this work [1].
 
-*/Table 1 First Result of the Experiment/*
+*Table 1 First Result of the Experiment*
 
 [[https://i.hizliresim.com/nOYljl.png]]
  
-*/Table 2 Second Result of the Experiment/*
+*Table 2 Second Result of the Experiment*
 
 [[https://i.hizliresim.com/vjYPX6.png]]
  
