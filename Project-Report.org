@@ -8,7 +8,7 @@
 
 *09,01,2017, Version 0.7*
 
-* *TABLE of CONTENTS*
+* *Table of Contents*
 
 [[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#1--introduction][1.Introduction]]
 
