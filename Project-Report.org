@@ -8,6 +8,108 @@
 
 *09,01,2017, Version 0.7*
 
+* *TABLE of CONTENTS*
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#1--introduction][1.Introduction]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#11problem-statement][1.1. Problem Statement]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#12related-work][1.2. Related Work]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#13solution-statement][1.3. Solution Statement]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#2literature-search][2. Literature Search]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#21ble-beacon-and-beacon-proximity-technologies][2.1. BLE Beacon and Beacon Proximity Technologies]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#211eddystone][2.1.1. EddyStone]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#212ibeacon][2.1.2. iBeacon]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#213altbeacon][2.1.3. AltBeacon]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#22web-services-windows-communication-foundation][2.2. Web Services: Windows Communication Foundation]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#23major-mobile-platforms][2.3. Major Mobile Platforms]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#231andorid][2.3.1. Android]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#232ios][2.3.2. iOS]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#3summary][3. Summary]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#31-technology-used][3.1. Technology Used]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#4software-requirements-specification][4. Software Requirements Specification]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#41introduction][4.1. Introduction]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#411purpose][4.1.1. Purpose]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#412scope-of-project][4.1.2. Scope of Project]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#413glossary][4.1.3. Glossary]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#414overview-of-document][4.1.4. Overview of Document]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#42overall-description][4.2. Overall Description]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#421product-perspective][4.2.1. Product Perspective]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#422development-methodology][4.2.2. Development Methodology]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#423user-characteristics][4.2.3. User Characteristics]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#43requirements-specification][4.3. Requirements Specification]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#431external-interface-requirements][4.3.1. External Interface Requirements]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#432functional-requirements][4.3.2. Functional Requirements]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#433software-system-attributes][4.3.3. Software System Attributes]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#5software-design-description][5. Software Design Description]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#51introduction][5.1. Introduction]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#511-purpose][5.1.1. Purpose]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#512scope][5.1.2. Scope]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#513-glossary][5.1.3. Glossary]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#514overview-of-document][5.1.4. Overview of the Document]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#52architecture-design][5.2. Architecture Design]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#521project-design-approach][5.2.1. Project Design Approach]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#53architecture-design-of-attendance-tracking-system][5.3. Architecture Design of Attendance Tracking System]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#531profile-management][5.3.1. Profile Management]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#532course-assignment][5.3.2. Course Assignment]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#533regular-attendance-tracking-system][5.3.3. Regular Attendance Tracking System]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#534secure-attendance-tracking-system][5.3.4. Secure Attendance Tracking System]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#535reporting-system][5.3.5. Reporting System]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#54activity-diagram][5.4. Activity Diagram]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#55database-diagram][5.5. Database Diagram]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#56use-case-realizations][5.6. Use Case Realizations]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#561brief-description-of-figure-12][5.6.1. Brief Description of Figure 12]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#6conclusions][6. Conclusions]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#acknowledgement][Acknowledgment]]
+
+[[https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Project-Report#references][References]]
+
 *Abstract*
 
 In most universities, tracking the attendance in lectures is processed by sheets that includes students’ id numbers, names, surnames and signs but this method has many disadvantages. Mostly, students sign for their friends which do not attend to the lectures and if the lecturers do not count the class and compare the number of signs with the number of students in the class, students who not attend the lectures may be counted as they are in class. Additionally, if the attendance paper is lost, lecturer may have in trouble for deciding which student does not attend the lectures properly. Because of these reasons, our system has become necessary to develop. Our system is designed to track the attendance with the Bluetooth Low Energy (BLE) signals which are embedded into the BLE Beacon device and the mobile application which will be developed in Android platform and catches the BLE signals and process these signals to decide whether the student is in the lecture or not.
