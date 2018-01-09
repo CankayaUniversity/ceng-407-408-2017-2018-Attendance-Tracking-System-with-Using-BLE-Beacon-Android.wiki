@@ -215,7 +215,7 @@ There are not any external communications interface requirements.
 
 [[https://i.hizliresim.com/dO4BG4.png]]
 
-  /*Figure 1 Login System’s Use Case Diagram*/
+  /Figure 1 Login System’s Use Case Diagram/
 
 *Brief Description:*
 
@@ -257,7 +257,7 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 
 [[https://i.hizliresim.com/nOYlJV.png]]
  
-/*Figure 2 Registration System’s Use Case Diagram*/
+/Figure 2 Registration System’s Use Case Diagram/
 
 *Brief Description:*
 
@@ -302,7 +302,7 @@ In Registration Use Case diagram (Fig.2) shows that the functions which can be u
 
 [[https://i.hizliresim.com/bBQ6Lb.png]]
  
-/*Figure 3 Use Case Diagram of Regular Attendance Tracking*/
+/Figure 3 Use Case Diagram of Regular Attendance Tracking/
 
 *Brief Description:*
 
@@ -344,7 +344,7 @@ In Regular Attendance Tracking Use Case diagram (Fig.3) shows that the functions
 
 [[https://i.hizliresim.com/kOZ6OD.png]]
 
-/* Figure 4 Use Case Diagram of Secure Attendance Tracking*/
+/Figure 4 Use Case Diagram of Secure Attendance Tracking/
 
 *Brief Description:*
 
@@ -378,7 +378,7 @@ In Secure Attendance Tracking Use Case diagram (Fig.4) shows that the functions 
 
 [[https://i.hizliresim.com/oOnVOb.png]]
  
-/*Figure 5 Use Case Diagram of Reporting Attendance*/
+/Figure 5 Use Case Diagram of Reporting Attendance/
 
 *Brief Description:*
 
@@ -420,11 +420,11 @@ Use Case:
 
 [[https://i.hizliresim.com/vjYPP4.png]]
  
-/*Figure 6 Use Case Diagram of Course Assignment for Lecturers*/
+/Figure 6 Use Case Diagram of Course Assignment for Lecturers/
 
 *Brief Description:*
 
-In Course Assignment for Lecturers Use Case diagram (figure no) shows that the functions that lecturers can use for selecting the courses that they give. Lecturers are able to use following functions: Select Courses, Select Sections and Save. All lecturers must be logged in into the system.
+In Course Assignment for Lecturers Use Case diagram (Fig.5) shows that the functions that lecturers can use for selecting the courses that they give. Lecturers are able to use following functions: Select Courses, Select Sections and Save. All lecturers must be logged in into the system.
 
 *Initial Step by Step Description:*
 
@@ -458,7 +458,7 @@ In Course Assignment for Lecturers Use Case diagram (figure no) shows that the f
 
 [[https://i.hizliresim.com/JQdDDJ.png]]
  
-/*Figure 7 Use Case Diagram of Course Assignment for Students*/
+/Figure 7 Use Case Diagram of Course Assignment for Students/
 
 *Brief Description:*
 
@@ -509,7 +509,7 @@ In Course Assignment for Students Use Case diagram (Fig.7) shows that the functi
 
 [[https://i.hizliresim.com/m2qoN4.png]]
 
-/*Figure 8 Use Case Diagram of Administration System*/
+/Figure 8 Use Case Diagram of Administration System/
 
 *Brief Description:*
 
@@ -651,7 +651,7 @@ We have planned to use Incremental Software Development Methodology (ISDM) to bu
 
 [[https://i.hizliresim.com/gOj6Y0.jpg]]
 
-/*Figure 9 Class Diagram of Attendance Tracking System*/
+/Figure 9 Class Diagram of Attendance Tracking System/
 
 Figure 9 shows information about connection and relationships between the classes within the system. AttendanceSystem is the main class which contains other components of the other actors. It is responsible for taking attendance in the classroom either within regular or secure mode. Also, it is responsible for connections between other classes. Actor class represents all the users who use the system. Student class represents all students that are taking and attending courses and there will be interaction between Student and BLE Beacon device. Lecturer class describes all lecturers that are giving courses and want to take attendance with Attendance Tracking System. Admin class is for actor which manages and maintains the system. Course class includes data that is about courses such as course code, course name and sections related with the course. Classroom class represents a class where the attendance system works. AttendanceReport class describes an attendance report of a classroom. RegularMode is for the mode that is works with BLE Beacon. SecureMode represents the attendance mode which is based on photographs of the students.
 
@@ -787,7 +787,7 @@ Figure 9 shows information about connection and relationships between the classe
 
 [[https://i.hizliresim.com/bBQ6Zj.jpg]]
  
-/*Figure 10 Activity Diagram of Attendance Tracking System*/
+/Figure 10 Activity Diagram of Attendance Tracking System/
 
 Figure 10 shows how the regular attendance tracking system works as an activity diagram. After student log into the system will be shown to the student. The student shall initiate the Bluetooth detection service on his/her mobile phone for tracking attendance information with BLE Beacon. After that, the application shall detect Bluetooth signal that BLE Beacon sends. If the signal received properly, the application will capture current time log entry and save in the database with the related student ID number. This process will repeat itself during the class activity every 60 seconds. If the signal is not received properly, the system shall shutdown service.  
 
@@ -795,7 +795,7 @@ Figure 10 shows how the regular attendance tracking system works as an activity 
 
 [[https://i.hizliresim.com/p6vnMn.png]]
  
-/*Figure 11 Database Diagram of Attendance Tracking System*/
+/Figure 11 Database Diagram of Attendance Tracking System/
 
 Figure 11 shows the database diagram of Attendance Tracking System. Admin, Lecturer and Student tables store actor information related with the statue in the system. Department table represents departments in the university and is consisted of department name and abbreviation of the department like CENG, ECE etc. Course table is consisted of course name, course code and includes information of related department with course. Course-Section_Relationship table stores sections of the courses. Taken_Lectures is represents taken courses of the students. When a student makes a course assignment this table will be used to match a student with a course and section. Given_Lectures table stores information of given courses by a lecturer. Similarly, with Taken_Lectures, when a lecturer makes a course assignment, this table will be used to store assignment data for lecturers. Classroom table is used to store general information of a classroom environment for a course. Attended_Students stores students who are attended to classroom activity. Thus, we can capture attended student list and also we can easily find absent students.
 
@@ -805,7 +805,7 @@ Figure 11 shows the database diagram of Attendance Tracking System. Admin, Lectu
 
 [[https://i.hizliresim.com/LbdD8V.jpg]]
  
-/*Figure 12 Components of Attendance Tracking System*/
+/Figure 12 Components of Attendance Tracking System/
 
 *** *5.6.1.	Brief Description of Figure 12*
 
