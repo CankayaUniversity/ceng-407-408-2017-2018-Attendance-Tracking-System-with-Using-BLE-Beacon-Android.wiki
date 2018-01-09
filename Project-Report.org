@@ -40,11 +40,11 @@ The first work aims to create a new framework for indoor positioning to enhance 
 
 The tables below show the experimental results of the work. In Table 1, 55 locations are tried to estimate and 1181 scans are used. In Table 2, location number is increased to 56 and number of scans are 2294. Moreover, some methods are used in these experiments which are MAX, Redpin and Boosting. Boosting method is the method that is developed in this work [1].
 
-/*Table 1 First Result of the Experiment*/ 
+*/Table 1 First Result of the Experiment/*
 
 [[https://i.hizliresim.com/nOYljl.png]]
  
-/*Table 2 Second Result of the Experiment*/
+*/Table 2 Second Result of the Experiment/*
 
 [[https://i.hizliresim.com/vjYPX6.png]]
  
@@ -154,12 +154,15 @@ We have planned to use Incremental Software Development Methodology (ISDM) to bu
 *4.2.3.1	Student*
 
 4.2.4.1.1 Student must be a student at Çankaya University. 
+
 4.2.4.1.2 Student must take the related courses in the semester.
 
 *4.2.3.2	Lecturer*
 
 4.2.4.2.1 Lecturer must be a lecturer at Çankaya University.
+
 4.2.4.2.2 Lecturer must give the related courses in the semester.
+
 4.2.4.2.3 Lecturer must know how to use the system.
 
 *4.2.3.3	Admin*
@@ -199,9 +202,13 @@ There are not any external communications interface requirements.
 *Use Case:*
 
 •	Login as Admin
+
 •	Login as Lecturer
+
 •	Login as Student
+
 •	Change Password
+
 •	Logout
 
 *Diagram:*
@@ -243,6 +250,7 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 *Use Case:*
 
 •	Register as Student
+
 •	Register as Lecturer
 
 *Diagram:*
@@ -283,8 +291,11 @@ In Registration Use Case diagram (Fig.2) shows that the functions which can be u
 *Use Case:*
 
 •	Initiate Bluetooth Detection Service
+
 •	Detect BLE Signals
+
 •	Capture Time Log Entry
+
 •	Record Logs to Database
 
 *Diagram:*
@@ -322,8 +333,11 @@ In Regular Attendance Tracking Use Case diagram (Fig.3) shows that the functions
 *Use Case:*
 
 •	Take Photograph
+
 •	Upload Photograph
+
 •	Show Photograph
+
 •	Take Attendance
 
 *Diagram:*
@@ -351,9 +365,13 @@ In Secure Attendance Tracking Use Case diagram (Fig.4) shows that the functions 
 *Use Case:*
 
 •	Select Course
+
 •	Show Daily Report
+
 •	Show Weekly Report
+
 •	Show Report for Semester
+
 •	Show Report for Student
 
 *Diagram:*
@@ -393,7 +411,9 @@ In Reporting Attendance Use Case diagram (Fig.5) shows that the functions which 
 Use Case:
 
 •	Select Courses
+
 •	Select Sections
+
 •	Save
 
 *Diagram:*
@@ -429,7 +449,9 @@ In Course Assignment for Lecturers Use Case diagram (figure no) shows that the f
 *Use Case:*
 
 •	Select Courses
+
 •	Select Sections
+
 •	Save
 
 *Diagram:*
@@ -464,14 +486,23 @@ In Course Assignment for Students Use Case diagram (Fig.7) shows that the functi
 *Use Case:*
 
 •	Delete Student Account
+
 •	Delete Lecturer Account
+
 •	Show List of Student
+
 •	Search Student
+
 •	Add Course Assignment
+
 •	Update Course Assignment
+
 •	Delete Course Assignment
+
 •	Search Lecturer
+
 •	Delete Admin
+
 •	Create New Admin
 
 *Diagram:*
@@ -559,6 +590,7 @@ In Administration System Use Case diagram (Fig.8) shows that admins are able to 
 *4.3.3.5.	Portability*
 
 •	Tracking System must work in every class which has BLE Beacon device.
+
 •	Tracking System is designed for the devices with Android version 5.1 and above, so Tracking System must work properly with the possible new versions of Android platform. 
 
 * *5.	Software Design Description*
