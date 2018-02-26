@@ -14,6 +14,4 @@ Tracking and monitoring students’ attendance to lectures is a time-consuming a
 
 **Also, you can visit our project website for further information.**[Click Here.](http://attendancesystem.xyz/)
 
-[Work Plan](https://docs.google.com/spreadsheets/d/1vL_T111XoOs0uNT-55z1W8UzqaB2UgX1YHtoRlEuYvI/edit?usp=sharing)
-
 ***
