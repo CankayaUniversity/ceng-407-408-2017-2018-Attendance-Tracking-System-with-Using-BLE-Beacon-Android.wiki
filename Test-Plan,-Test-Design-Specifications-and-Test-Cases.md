@@ -27,7 +27,7 @@
 
 [2.2. Regular Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#22-regular-mode-attendance-tracking-system-rm)
 
-[2.3. Secure Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#23-secure-mode-attendance-tracking-system-sm-)
+[2.3. Secure Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#23-secure-mode-attendance-tracking-system-sm)
 
 [2.4. Reporting System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#24-reporting-systemrs)
 
@@ -120,7 +120,9 @@ This feature provides daily, weekly, monthly and semester report for both lectur
 •	All High, Medium and Low Priority test cases passed
 
 # **4.	REFERENCES**
+
 [1] 	Group17_SRS_V0.6, December 10, 2017
+
 [2] 	Group17_SDD_V0.7, December 31, 2017  
 
 # **5.	TEST DESIGN SPECIFICATIONS**
@@ -522,15 +524,15 @@ After selecting “Report for Student” button, a report that includes the info
 
 ## **6.3 	GUI.SLGN_BTN.01**
 
-|                       |                                                                       |  | 
+|                       |                                                                       |  |  
 |-----------------------|-----------------------------------------------------------------------|--| 
 | TC_ID                 | GUI.SLGN_BTN.01                                                       |  | 
 | Purpose               | Enter a valid student number and password.                            |  | 
 | Requirements          | 3.2.1                                                                 |  | 
 | Priority              | Low                                                                   |  | 
-| Estimated Time Needed | 2 Minute                                                              |  | 
+| Estimated Time Needed | 2 Minute                                                              |  |
 | Dependency            | -                                                                     |  | 
-| Setup                 | A student user should be created.                                     |  | 
+| Setup                 | A student user should be created.                                     |  |
 | Procedure             | [A01] Go to the Login page                                            |  | 
 |                       | [A02] Enter a valid student number and password.                      |  | 
 |                       | [A03] Click on the “Login” button.                                    |  | 
@@ -541,47 +543,47 @@ After selecting “Report for Student” button, a report that includes the info
 
 ## **6.4 	GUI.SLGN_BTN.02**
 
-|                       |                                                                     |  | 
+|                       |                                                                     |  |  
 |-----------------------|---------------------------------------------------------------------|--| 
-| TC_ID                 | GUI.SLGN_BTN.02                                                     |  | 
+| TC_ID                 | GUI.SLGN_BTN.02                                                     |  |
 | Purpose               | Enter a invalid student number or password.                         |  | 
 | Requirements          | 3.2.1                                                               |  | 
-| Priority              | Low                                                                 |  | 
-| Estimated Time Needed | 2 Minute                                                            |  | 
-| Dependency            | -                                                                   |  | 
-| Setup                 | A student user should be created.                                   |  | 
-| Procedure             | [A01] Go to the Login page.                                         |  | 
-|                       | [A02] Enter an invalid student number or password.                  |  | 
-|                       | [A03] Click on the “Login” button.                                  |  | 
-|                       | [V01] Observe that “Student number or password is invalid” message. |  | 
-| Cleanup               | Close login interface                                               |  | 
+| Priority              | Low                                                                 |  |
+| Estimated Time Needed | 2 Minute                                                            |  |
+| Dependency            | -                                                                   |  |
+| Setup                 | A student user should be created.                                   |  |
+| Procedure             | [A01] Go to the Login page.                                         |  |
+|                       | [A02] Enter an invalid student number or password.                  |  |
+|                       | [A03] Click on the “Login” button.                                  |  |
+|                       | [V01] Observe that “Student number or password is invalid” message. |  |
+| Cleanup               | Close login interface                                               |  |
 
 
 ## **6.5 	GUI.LLGN_BTN.01**
 
-|                       |                                                                        |  | 
-|-----------------------|------------------------------------------------------------------------|--| 
-| TC_ID                 | GUI.LLGN_BTN.01                                                        |  | 
-| Purpose               | Enter a valid e-mail and password.                                     |  | 
-| Requirements          | 3.2.1                                                                  |  | 
-| Priority              | Low                                                                    |  | 
-| Estimated Time Needed | 2 Minute                                                               |  | 
+|                       |                                                                        |  |  
+|-----------------------|------------------------------------------------------------------------|--|
+| TC_ID                 | GUI.LLGN_BTN.01                                                        |  |
+| Purpose               | Enter a valid e-mail and password.                                     |  |
+| Requirements          | 3.2.1                                                                  |  |
+| Priority              | Low                                                                    |  |
+| Estimated Time Needed | 2 Minute                                                               |  |
 | Dependency            | -                                                                      |  | 
 | Setup                 | A lecturer user should be created.                                     |  | 
 | Procedure             | [A01] Go to the Login page.                                            |  | 
 |                       | [A02] Enter a valid lecturer e-mail and password.                      |  | 
-|                       | [A03] Click on the “Login” button.                                     |  | 
+|                       | [A03] Click on the “Login” button.                                     |  |
 |                       | [V01] Observe that login is successful and lecturer page is displayed. |  | 
 | Cleanup               | Logout                                                                 |  | 
 
 
 ## **6.6 	GUI.LLGN_BTN.02**
 
-|                       |                                                                     |  | 
+|                       |                                                                     |  |  
 |-----------------------|---------------------------------------------------------------------|--| 
 | TC_ID                 | GUI.LLGN_BTN.02                                                     |  | 
-| Purpose               | Enter an invalid e-mail or password.                                |  | 
-| Requirements          | 3.2.1                                                               |  | 
+| Purpose               | Enter an invalid e-mail or password.                                |  |
+| Requirements          | 3.2.1                                                               |  |
 | Priority              | Low                                                                 |  | 
 | Estimated Time Needed | 2 Minute                                                            |  | 
 | Dependency            | -                                                                   |  | 
@@ -597,12 +599,12 @@ After selecting “Report for Student” button, a report that includes the info
 ## **6.7 	GUIALGN_BTN.01**
 
 |                       |                                                                 |  | 
-|-----------------------|-----------------------------------------------------------------|--| 
-| TC_ID                 | GUI.ALGN_BTN.01                                                 |  | 
+|-----------------------|-----------------------------------------------------------------|--|
+| TC_ID                 | GUI.ALGN_BTN.01                                                 |  |
 | Purpose               | Enter a valid username and password.                            |  | 
-| Requirements          | 3.2.1                                                           |  | 
-| Priority              | Low                                                             |  | 
-| Estimated Time Needed | 2 Minute                                                        |  | 
+| Requirements          | 3.2.1                                                           |  |
+| Priority              | Low                                                             |  |
+| Estimated Time Needed | 2 Minute                                                        |  |
 | Dependency            | -                                                               |  | 
 | Setup                 | An admin user should be created.                                |  | 
 | Procedure             | [A01] Go to the Login page.                                     |  | 
@@ -625,8 +627,8 @@ After selecting “Report for Student” button, a report that includes the info
 | Setup                 | An admin user should be created.                                      |  | 
 | Procedure             | [A01] Go to the Login page.                                           |  | 
 |                       | [A02] Enter an invalid admin username or password.                    |  | 
-|                       | [A03] Click on the “Login” button.                                    |  | 
-|                       | [V01] Observe that “Username or password is invalid” message appears. |  | 
+|                       | [A03] Click on the “Login” button.                                    |  |
+|                       | [V01] Observe that “Username or password is invalid” message appears. |  |
 | Cleanup               | Close login interface                                                 |  | 
 
 
@@ -944,7 +946,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.SCANB.01                                                                               | 
 | Purpose               | Do not give any permission to the application                                             | 
 | Requirements          | 3.2.3                                                                                     | 
-| Priority              | H                                                                                         | 
+| Priority              | High                                                                                         | 
 | Estimated Time Needed | 1 Minute                                                                                  | 
 | Dependency            | Student login test case passed.                                                           | 
 | Setup                 | Login to the system as student. “Initiate Service” button is selected.                    | 
@@ -960,7 +962,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.SCANB.02                                                               | 
 | Purpose               | Give permission to the system for accessing Bluetooth Services            | 
 | Requirements          | 3.2.3                                                                     | 
-| Priority              | H                                                                         | 
+| Priority              | High                                                                         | 
 | Estimated Time Needed | 1 Minute                                                                  | 
 | Dependency            | Student login test case passed.                                           | 
 | Setup                 | Login to the system as student. “Initiate Service” button is selected.    | 
@@ -976,7 +978,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.SCANB.03                                                                    | 
 | Purpose               | Scan nearby beacons continuously                                               | 
 | Requirements          | 3.2.3                                                                          | 
-| Priority              | H                                                                              | 
+| Priority              | High                                                                              | 
 | Estimated Time Needed | 40 Minute                                                                      | 
 | Dependency            | Student login test case passed. Bluetooth services is working.                 | 
 | Setup                 | Student should login the system.                                               | 
@@ -992,7 +994,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.CTLE.01                                                                                        | 
 | Purpose               | Caputering time log entry every 10 seconds.                                                       | 
 | Requirements          | 3.2.3                                                                                             | 
-| Priority              | H                                                                                                 | 
+| Priority              | High                                                                                                | 
 | Estimated Time Needed | 40 Minute                                                                                         | 
 | Dependency            | Student login, Scan beacon test cases passed. Bluetooth services is running.                      | 
 | Setup                 | Student should login the system.                                                                  | 
@@ -1009,7 +1011,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.CTLE.02                                                                                        | 
 | Purpose               | Store the captured time enry on the dabase                                                        | 
 | Requirements          | 3.2.3                                                                                             | 
-| Priority              | H                                                                                                 | 
+| Priority              | High                                                                                                 | 
 | Estimated Time Needed | 40 Minute                                                                                         | 
 | Dependency            | Student login, Scan beacon test cases passed. Bluetooth services is running.                      | 
 | Setup                 | Student should login the system.                                                                  | 
@@ -1027,7 +1029,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RM.SAL.01                                                                     | 
 | Purpose               | Show attendance logs of the classroom                                         | 
 | Requirements          | 3.2.3                                                                         | 
-| Priority              | H                                                                             | 
+| Priority              | High                                                                             | 
 | Estimated Time Needed | 40 Minute                                                                     | 
 | Dependency            | Lecturer login, Scan beacon test cases passed. Bluetooth services is running. | 
 | Setup                 | Lecturer should login the system.                                             | 
@@ -1044,7 +1046,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.TI.01                                                                                       | 
 | Purpose               | Open the camera                                                                                | 
 | Requirements          | 3.2.4                                                                                          | 
-| Priority              | H                                                                                              | 
+| Priority              | High                                                                                           | 
 | Estimated Time Needed | 2 Minute                                                                                       | 
 | Dependency            | Student login test case should pass.                                                           | 
 | Setup                 | Login to the system as student.                                                                | 
@@ -1060,7 +1062,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.TI.02                                                                                                              | 
 | Purpose               | Take a picture                                                                                                        | 
 | Requirements          | 3.2.4                                                                                                                 | 
-| Priority              | H                                                                                                                     | 
+| Priority              | High                                                                                                                     | 
 | Estimated Time Needed | 2 Minute                                                                                                              | 
 | Dependency            | Open camera test case should pass.                                                                                    | 
 | Setup                 | Login to the system as student and select secure mode.                                                                | 
@@ -1077,7 +1079,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.UI.01                                                                                                     | 
 | Purpose               | Upload a picture                                                                                             | 
 | Requirements          | 3.2.4                                                                                                        | 
-| Priority              | H                                                                                                            | 
+| Priority              | High                                                                                                            | 
 | Estimated Time Needed | 2 Minute                                                                                                     | 
 | Dependency            | Login test case should pass.                                                                                 | 
 | Setup                 | Login to the system as student and select secure mode.                                                       | 
@@ -1093,7 +1095,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.UI.02                                                                                                                    | 
 | Purpose               | Upload a picture                                                                                                            | 
 | Requirements          | 3.2.4                                                                                                                       | 
-| Priority              | H                                                                                                                           | 
+| Priority              | High                                                                                                                           | 
 | Estimated Time Needed | 2 Minute                                                                                                                    | 
 | Dependency            | Login test case should pass.                                                                                                | 
 | Setup                 | Login to the system as student and select secure mode.                                                                      | 
@@ -1110,7 +1112,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.SI.01                                                                      | 
 | Purpose               | See the taken images.                                                         | 
 | Requirements          | 3.2.4                                                                         | 
-| Priority              | H                                                                             | 
+| Priority              | High                                                                             | 
 | Estimated Time Needed | 2 Minute                                                                      | 
 | Dependency            | Login lecturer test case should pass.                                         | 
 | Setup                 | Login to the system as lecturer.                                              | 
@@ -1126,7 +1128,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | SM.TA.01                                                                                          | 
 | Purpose               | See the taken images.                                                                             | 
 | Requirements          | 3.2.4                                                                                             | 
-| Priority              | H                                                                                                 | 
+| Priority              | High                                                                                                 | 
 | Estimated Time Needed | 2 Minute                                                                                          | 
 | Dependency            | Show images test case should pass.                                                                | 
 | Setup                 | Login to the system as lecturer.                                                                  | 
@@ -1273,7 +1275,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RS.RFL.02                                                                                                                                                     | 
 | Purpose               | Display generated report                                                                                                                                      | 
 | Requirements          | 3.2.5                                                                                                                                                         | 
-| Priority              | High                                                                                                                                                          | 
+| Priority              | Medium                                                                                                                                                         | 
 | Estimated Time Needed | 4 Minutes                                                                                                                                                     | 
 | Dependency            | Generate report test case should pass.                                                                                                                        | 
 | Setup                 | Login to thte system as lecturer.                                                                                                                             | 
@@ -1306,7 +1308,7 @@ After selecting “Report for Student” button, a report that includes the info
 | TC_ID                 | RS.RFS.02                                                                                                           | 
 | Purpose               | Display generated report                                                                                            | 
 | Requirements          | 3.2.5                                                                                                               | 
-| Priority              | High                                                                                                                | 
+| Priority              | Medium                                                                                                                | 
 | Estimated Time Needed | 4 Minutes                                                                                                           | 
 | Dependency            | Generate report test case should pass.                                                                              | 
 | Setup                 | Login to thte system as student.                                                                                    | 
