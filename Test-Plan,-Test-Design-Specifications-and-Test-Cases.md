@@ -103,7 +103,7 @@ This feature mainly contains all the buttons, check boxes and similar interface 
 
 This feature mainly contains the attendance tracking with the Beacon device and updating the attendance status of each student. 
 
-## **2.3 	Secure Mode Attendance Tracking System (SM) **
+## **2.3 	Secure Mode Attendance Tracking System (SM)**
 
 This feature is designed with the idea that attendances can be tracked more secure in the exams. Students should take and upload the pictures to be marked as attended.
 
