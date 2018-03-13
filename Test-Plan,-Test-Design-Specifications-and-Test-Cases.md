@@ -1,3 +1,14 @@
+# **Test Plan, Test Design Specifications and Test Cases**
+
+# **Attendance Tracking System with Using BLE Beacon and Android Platform**
+
+**Melihsah Akin, Berkan Gurel and Mertcan Kokcur**
+
+**Department of Computer Engineering, Cankaya University**
+
+**14,03,2018, Version 1.1**
+
+
 # **TABLE OF CONTENTS**
 
 [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#1introduction)
