@@ -48,6 +48,8 @@
 
 [5.4. Reporting System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#54-reporting-system-rs)
 
+[5.4.1. Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#541-subfeatures-to-be-tested)
+
 [5.4.2. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#542-test-cases)
 
 [6. DETAILED TEST CASES](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#6detailed-test-cases)
