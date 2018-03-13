@@ -810,53 +810,48 @@ Cleanup	Logout from the system
 
 
 
-6.39 	RS.SMR.02
-TC_ID	RS.SMR.02
-Purpose	Update the attendance table.
-Requirements	3.2.5
-Priority	Medium
-Estimated Time Needed	2 Minutes
-Dependency	Show monthly report test case should pass
-Setup	Login to the system either as a lecturer or as a student and click “Select Course” button from the reporting menu.
-Procedure		[A01] Select a course from the dropdown list and select the check boxes for the date.
-		[V01] Observe that an attendance report table is updated for the selected date from the check boxes.
-Cleanup	Logout from the system
+## **6.39 RS.SMR.02**
 
-6.40 	RS.RFL.01
-TC_ID	RS.RFL.01
-Purpose	Generate a report that includes the attendance information.
-Requirements	3.2.5
-Priority	High
-Estimated Time Needed	4 Minutes
-Dependency	A lecturer must be assigned for at least one course and at least one lecture’s attendance must be tracked.
-Setup	Login to the system as lecturer.
-Procedure		[A01] Select a course from the dropdown list and select the check boxes for the date.
-		[V01] Observe that “Report generated successfully” message is displayed.
-Cleanup	Logout from the system
+| TC_ID | RS.SMR.02 |
+| --- | --- |
+| Purpose | Update the attendance table. |
+| Requirements | 3.2.5 |
+| Priority | Medium |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | Show monthly report test case should pass |
+| Setup | Login to the system either as a lecturer or as a student and click “Select Course” button from the reporting menu. |
+| Procedure | [A01] Select a course from the dropdown list and select the check boxes for the date. |               
+|           | [V01] Observe that an attendance report table is updated for the selected date from the check boxes. |
+| Cleanup | Logout from the system. |
+
+## **6.40 RS.RFL.01**
+
+| TC_ID | RS.RFL.01 |
+| --- | --- |
+| Purpose | Generate a report that includes the attendance information. |
+| Requirements | 3.2.5 |
+| Priority | High |
+| Estimated Time Needed | 4 Minutes |
+| Dependency | A lecturer must be assigned for at least one course and at least one lecture’s attendance must be tracked |
+| Setup | Login to the system as lecturer. |
+| Procedure | [A01] Select a course from the dropdown list and select the check boxes for the date.
+|           | [V01] Observe that “Report generated successfully” message is displayed. |
+| Cleanup | Logout from the system. |
 
 
 
 
-6.41 	RS.RFL.02
+## **6.41 	RS.RFL.02**
 
-|TC_ID	RS.RFL.01 |
-|Purpose | Generate a report that includes the attendance information. |
-
-|Requirements | 3.2.5 |
-
-|Priority | High |
-
-|Estimated Time Needed | 4 Minutes |
-
-|Dependency | Generate report test case should pass. |
-
-|Setup | Login to thte system as lecturer. |
-
-|Procedure | [A01] Select a course from the dropdown list and select the check boxes for the date. |
-
-|	   | [V01] Observe that a report that includes all the students’ names, surnames, student IDs and the number of |
-  
-|          |      hours that each of student attended to the course between the given dates. |
-
-|          |      Cleanup	Logout from the system |
+| TC_ID | RS.RFL.01 |
+| --- | --- |
+| Purpose | Generate a report that includes the attendance information. |
+| Requirements | 3.2.5 |
+| Priority | High |
+| Estimated Time Needed | 4 Minutes |
+| Dependency | Generate report test case should pass. |
+| Setup | Login to thte system as lecturer. |
+| Procedure | [A01] Select a course from the dropdown list and select the check boxes for the date.
+|           | [V01] Observe that a report that includes all the students’ names, surnames, student IDs and the number of hours that each of student attended to the course between the given dates. |
+| Cleanup | Logout from the system |
 
