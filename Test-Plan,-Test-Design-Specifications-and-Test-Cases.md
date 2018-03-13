@@ -68,8 +68,8 @@
 
 ## **1.1 	Version Control**
 
-| Version No | Description of Changes | Date |
-| --- | --- |          
+| Version No | Description of Changes | Date |         
+| --- | --- | --- |
 | 1.0 | First Version | April 19, 2018 |
 | 1.1 | Second Version | April 26, 2018 |
 | 1.2 | Third Version | May 02, 2018 |
