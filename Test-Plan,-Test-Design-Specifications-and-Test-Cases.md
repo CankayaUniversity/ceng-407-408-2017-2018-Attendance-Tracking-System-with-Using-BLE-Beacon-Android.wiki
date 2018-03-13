@@ -841,13 +841,22 @@ Cleanup	Logout from the system
 
 |TC_ID	RS.RFL.01 |
 |Purpose | Generate a report that includes the attendance information. |
+
 |Requirements | 3.2.5 |
+
 |Priority | High |
+
 |Estimated Time Needed | 4 Minutes |
+
 |Dependency | Generate report test case should pass. |
+
 |Setup | Login to thte system as lecturer. |
+
 |Procedure | [A01] Select a course from the dropdown list and select the check boxes for the date. |
-|	   | [V01] Observe that a report that includes all the students’ names, surnames, student IDs and the number of |  
+
+|	   | [V01] Observe that a report that includes all the students’ names, surnames, student IDs and the number of |
+  
 |          |      hours that each of student attended to the course between the given dates. |
+
 |          |      Cleanup	Logout from the system |
 
