@@ -317,7 +317,7 @@ In Regular Attendance Tracking Use Case diagram (Fig.3) shows that the functions
 
 2.1.	Beacon shall send signals within range of thirty (30) meters square.
 
-2.2.	Beacon shall send signals every sixty (60) seconds.
+2.2.	Beacon shall send signals every ten (10) seconds.
 
 3.	When the device detects, BLE Beacon signals,
 
