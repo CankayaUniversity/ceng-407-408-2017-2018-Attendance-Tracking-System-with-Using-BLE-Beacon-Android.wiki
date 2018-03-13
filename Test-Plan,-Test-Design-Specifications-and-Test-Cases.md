@@ -1,3 +1,56 @@
+# **TABLE OF CONTENTS**
+
+[1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#1introduction)
+
+[1.1. Version Control](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#11-version-control)
+
+[1.2. Overview](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#12-overview)
+
+[1.3. Scope](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#13-scope)
+
+[1.4. Terminology](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#14-terminology)
+
+[2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#2features-to-be-tested)
+
+[2.1. Graphical User Interface](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#21-graphical-user-interface-gui)
+
+[2.2. Regular Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#22-regular-mode-attendance-tracking-system-rm)
+
+[2.3. Secure Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#23-secure-mode-attendance-tracking-system-sm-)
+
+[2.4. Reporting System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#24-reporting-systemrs)
+
+[3. ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#3item-passfail-criteria)
+
+[3.1. Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#31-exit-criteria)
+
+[4. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#4references)
+
+[5. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#5test-design-specifications)
+
+[5.1. Graphical User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#51-graphical-user-interfaces)
+
+[5.1.1. Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#511-subfeatures-to-be-tested)
+
+[5.1.2. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#512-test-cases)
+
+[5.2. Regular Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#52-regular-mode-attendance-tracking-system-rm)
+
+[5.2.1. Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#521-subfeatures-to-be-tested)
+
+[5.2.2. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#522-test-cases)
+
+[5.3. Secure Mode Attendance Tracking System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#53-secure-mode-attendance-tracking-system-sm)
+
+[5.3.1. Subfeatures to be tested](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#531-subfeatures-to-be-tested)
+
+[5.3.2. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#532-test-cases)
+
+[5.4. Reporting System](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#54-reporting-system-rs)
+
+[5.4.2. Test Cases](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#542-test-cases)
+
+[6. DETAILED TEST CASES](https://github.com/CankayaUniversity/ceng-407-408-Attendance-Tracking-System-with-Using-BLE-Beacon-Android/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases#6detailed-test-cases)
 # **1.	INTRODUCTION**
 
 ## **1.1 	Version Control**
@@ -361,7 +414,7 @@ Lecturer can mark the student as attended the class activity by checking checkbo
 
 ### 5.4 	Reporting System (RS)
 
-**5.4.1 Subfeatures to be tested**
+### **5.4.1 Subfeatures to be tested**
 
 **5.4.1.1	Select Course (RS.SC)**
 
