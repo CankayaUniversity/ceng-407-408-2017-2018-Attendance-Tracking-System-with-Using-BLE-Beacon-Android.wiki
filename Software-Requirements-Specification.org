@@ -230,11 +230,11 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 
 4.	If student selects change password button, the system asks the e-mail address that related with student’s account.
 
-4.1.	System shall send a message which includes a random generated code with 6-digits to the student’s phone which is identified in the system for changing the password.
+4.1.	System shall send an e-mail which includes a random generated code with 6-digits to the student’s asked e-mail which is identified in the system for changing the password.
 
-4.2.	A changing password interface shall be called for entering the code that is sent to the student’s phone.
+4.2.	A changing password interface shall be called for entering the code that is sent to the student’s e-mail.
 
-4.3.	Student shall enter the code within 2 minutes into the changing password interface.
+4.3.	Student shall enter the code within 4 minutes into the changing password interface.
 
 5.	All lecturers, students and admins shall log out from the system properly.
 
