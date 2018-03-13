@@ -20,5 +20,6 @@ Contents of this Wiki Page:
 * Project Report
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1vL_T111XoOs0uNT-55z1W8UzqaB2UgX1YHtoRlEuYvI/edit?usp=sharing)
 * [Project Website](http://attendancesystem.xyz/)
+* Test Plan, Test Design Specifications and Test Cases
 
 ***
