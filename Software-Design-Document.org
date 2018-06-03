@@ -253,7 +253,7 @@ Summary: Student and lecturer can make assignment for a course. Student must be 
  
 ** *2.3.	Activity Diagram*
  
-[[http://attendancesystem.xyz/SDDDiagrams/ActivityDiagram.jpeg]]
+[[http://attendancesystem.xyz/SDDDiagrams/ActivityDiagram.jpg]]
 
 /Figure 2 Activity Diagram of Attendance Tracking System/
 
@@ -271,7 +271,7 @@ Summary: Student and lecturer can make assignment for a course. Student must be 
 
 *Attendance Tracking System*
  
-[[http://attendancesystem.xyz/SDDDiagrams/Module.jpeg]]
+[[http://attendancesystem.xyz/SDDDiagrams/Module.jpg]]
 
 /Figure 4 Components of Attendance Tracking System/
 
