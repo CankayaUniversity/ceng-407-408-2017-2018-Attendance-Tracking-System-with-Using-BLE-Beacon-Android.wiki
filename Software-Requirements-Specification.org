@@ -206,7 +206,7 @@ We have planned to use Incremental Software Development Methodology (ISDM) to bu
 
 Diagram:
 
-[[https://i.hizliresim.com/RO5l4R.png]] 
+[[http://attendancesystem.xyz/SRSDiagrams/Login.png]]
 
 /Fig.1: Login System’s Use Case Diagram/
 
@@ -247,8 +247,8 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 •	*Register as lecturer*
 
 *Diagram:*
- 
-[[https://i.hizliresim.com/JOgyGQ.png]]
+
+[[http://attendancesystem.xyz/SRSDiagrams/Registration.png]] 
 
 /Fig.2: Registration System’s Use Case Diagram/
 
@@ -300,7 +300,7 @@ In Login System Use Case diagram (Fig.1) identifies the operations which can be 
 
 *Diagram:*
  
-[[https://i.hizliresim.com/Ey14jB.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/RegularAttendanceTracking.png]]
 
 /Fig.3: Use Case Diagram of Regular Attendance Tracking/
 
@@ -343,7 +343,7 @@ In Regular Attendance Tracking Use Case diagram (Fig.3) shows that the functions
 
 *Diagram:*
 
-[[https://i.hizliresim.com/WGOLdQ.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/SecureAttendanceTracking.png]]
  
 /Fig.4: Use Case Diagram of Secure Attendance Tracking/
 
@@ -379,7 +379,7 @@ In Secure Attendance Tracking Use Case diagram (Fig.4) shows that the functions 
 
 *Diagram:*
  
-[[https://i.hizliresim.com/rJbo7P.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/Reporting.png]]
 
 /Fig.5: Use Case Diagram of Reporting Attendance/
 
@@ -423,11 +423,9 @@ In Reporting Attendance Use Case diagram (Fig.5) shows that the functions which 
 
 *Diagram:*
 
-[[https://i.hizliresim.com/3p4n05.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/CourseAssignmentForLecturers.png]]
  
 /Fig.6: Use Case Diagram of Course Assignment for Lecturers/
-
-
 
 *Brief Description:*
 
@@ -464,7 +462,7 @@ In Course Assignment for Lecturers Use Case diagram (figure no) shows that the f
 
 *Diagram:*
 
- [[https://i.hizliresim.com/d7VAyr.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/CourseAssignmentforStudents.png]]
 
 /Fig.7: Use Case Diagram of Course Assignment for Students/
 
@@ -520,7 +518,7 @@ In Course Assignment for Students Use Case diagram (Fig.7) shows that the functi
 
 *Diagram:*
 
-[[https://i.hizliresim.com/lbg6nE.png]]
+[[http://attendancesystem.xyz/SRSDiagrams/AdministrationSystem.png]]
  
 /Fig.8: Use Case Diagram of Administration System/
 
